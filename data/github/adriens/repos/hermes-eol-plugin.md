@@ -6,7 +6,7 @@ language: Python
 topics: [devops, endoflife, eol, geol, hermes-agent, hermes-plugin, purl, sbom]
 stars: 0
 created_at: 2026-11-13
-updated_at: 2026-11-13
+updated_at: 2026-11-15
 archived: false
 has_readme: true
 ---

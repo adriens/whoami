@@ -1,7 +1,7 @@
 id,title,url,published_at,tags,reactions,comments,reading_time_minutes,is_dev_challenge
 2385057,🥳 We built the cli of our dreams to send sms ❣️,https://dev.to/optnc/we-built-the-cli-of-our-dreams-to-send-sms-3c7m,2025-04-14T21:48:18Z,"showdev,go,cli,learning",1,12,2,False
 1998753,"🔁➡️📘 Kafka documentation automation : HUGO, gomplate, Github Actions & pages",https://dev.to/optnc/kafka-documentation-automation-hugo-gomplate-github-actions-pages-68a,2024-09-18T20:30:38Z,"productivity,devops,kafka,showdev",2,2,3,False
-1949025,🔑 APIGEE 101: onboarding & authentication,https://dev.to/optnc/apigee-101-onboarding-authentication-1ghl,2024-09-02T20:50:34Z,"api,gcp,googlecloud,tutorial",4,2,2,False
+1949025,🔑 APIGEE 101: onboarding & authentication,https://dev.to/optnc/apigee-101-onboarding-authentication-1ghl,2024-09-02T20:50:34Z,"api,gcp,googlecloud,tutorial",5,2,2,False
 1933906,🧱 Custom components 💏 API{GEE} : sms automation w. Power Platform,https://dev.to/optnc/custom-components-apigee-sms-automation-w-power-platform-1mk7,2024-07-29T21:36:55Z,"powerplatform,googlecloud,nocode,apigateway",2,2,1,False
 1877483,"🥳 Mobitag.nc... 25 ans plus tard, des sms en SaaS via API{GEE}",https://dev.to/optnc/mobitagnc-25-ans-plus-tard-des-sms-en-saas-via-apigee-2h9e,2024-06-17T21:44:54Z,"apigateway,api,showdev,saas",8,5,2,False
 1775589,"📢 About job offers, innovation & data strategy 🔭",https://dev.to/optnc/about-job-offers-innovation-data-strategy-4c3f,2024-03-04T22:25:21Z,"datascience,jupyter,dataengineering,opendata",0,3,3,False
