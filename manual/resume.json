@@ -3672,7 +3672,7 @@
       "level": "Expert",
       "keywords": [
         "Approche centrée sur l'humain (12 recos)",
-        "Enthousiasme & dynamisme (14 recos)",
+        "Enthousiasme & dynamisme (15 recos)",
         "Disponibilité & réactivité (9 recos)",
         "Relations de confiance durables (7 recos)",
         "Sens de la livraison (6 recos)",
@@ -3703,7 +3703,7 @@
           "label": "faire preuve d’enthousiasme",
           "type": "skill/competence",
           "covers": [
-            "Enthousiasme & dynamisme (14 recos)"
+            "Enthousiasme & dynamisme (15 recos)"
           ]
         },
         {
@@ -4056,6 +4056,34 @@
     }
   ],
   "references": [
+    {
+      "name": "Quoc-Kim BUI",
+      "reference": "Merci à Adrien d'avoir enseigné aux MIAGE l'interopérabilité SI comme un passionné !\n\nLa liberté de travail offerte pour travailler sur des projets avec de vrais enjeux, tout en nous guidant et en donnant quelques tips par-ci par-là, était la plus grande force dans sa méthodologie d'enseignement honnêtement.\n\nVous voulez monter en compétences numériques sur du concret sans forcément passer par du théorique ? Pensez Adrien SALES !",
+      "x-position": "DUT MMI Graduate at New-Caledonia's University — Étudiant M2 MIAGE UNC",
+      "x-relationship": "Étudiant M2 MIAGE UNC — Adrien intervenant pédagogique (UE Interopérabilité des SI, promo 2026)",
+      "x-date": "2026-12-04",
+      "x-source": "LinkedIn",
+      "x-language": "fr",
+      "x-tags": [
+        "student-recommendation",
+        "pedagogie",
+        "pedagogy",
+        "transmission",
+        "mentorat",
+        "interoperability",
+        "tech-enthusiasm",
+        "autonomy",
+        "pragmatisme-techno",
+        "unc-partnership"
+      ],
+      "x-esco": [
+        {
+          "uri": "http://data.europa.eu/esco/skill/22b7d99d-252f-4572-8e3c-438ea87607eb",
+          "label": "faire preuve d’enthousiasme",
+          "type": "skill/competence"
+        }
+      ]
+    },
     {
       "name": "Yolande Poirier",
       "reference": "Adrien Sales's impact in the global technology space is not just his impressive technical capability, but his fundamental drive to create, teach, and connect people and things. Based in Nouméa, New Caledonia, Adrien acts as a vital bridge between complex systems and human collaboration, demonstrating that the best technology is the one that brings communities together.\n\nAs an active and prominent member of the Neo4j Ninjas Program, Adrien was recognized as a Featured Community Member. His contributions include writing code and mentoring, committed to sharing his love for graphs through prolific blogging, releasing open-source projects, and participating in community forums to ensure that nobody in his network has to solve a problem in isolation. For Adrien, being a Ninja is not a badge of exclusivity; it is a commitment to lift others up.\n\nAdrien's presentations at Neo4j's flagship NODES conferences highlight his unique talent for \"Data Culture and Management Storytelling\". Rather than presenting dry technical slides, Adrien constructs engaging narratives that make complex concepts universally accessible:\nNODES 2022 - \"From Game of Thrones to Information System Cartography\"\nNODES 24 - \"Cloud-Native Knowledge Graph Automation to Deliver AI Agents API\"\n\nAt his core, Adrien is a builder of human connections. Whether he is guiding students as a Teacher at the University of New Caledonia, contributing over 200 articles and 1,500 interactive discussions on the DEV Community platform, or sharing open datasets on Kaggle, his work is always defined by generosity. Adrien does not just manage projects; he cultivates a warm, inclusive, and sharing-focused culture wherever he goes.\n\nAny organization, community, or academic program would be incredibly fortunate to have Adrien as a leader, mentor, and advocate. He does not just build data networks; he builds networks of people.",
@@ -6272,8 +6300,8 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.46.0",
-    "lastModified": "2026-12-03",
+    "version": "v1.47.0",
+    "lastModified": "2026-12-04",
     "theme": "elegant",
     "x-esco-retrieved": "2026-11-15"
   }
