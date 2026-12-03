@@ -4,25 +4,25 @@ title: Tags
 description: Graphe de concepts (x-tags)
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-11-21'
+timestamp: '2026-12-03'
 ---
 
 125 concepts transversaux (graphe de connaissances).
 
 - [open-source](open-source.md) — 48 entrées
-- [data](data.md) — 42 entrées
-- [nouvelle-caledonie](nouvelle-caledonie.md) — 42 entrées
-- [pacifique](pacifique.md) — 38 entrées
+- [data](data.md) — 43 entrées
+- [nouvelle-caledonie](nouvelle-caledonie.md) — 43 entrées
+- [pacifique](pacifique.md) — 39 entrées
 - [international](international.md) — 29 entrées
-- [civic-tech](civic-tech.md) — 25 entrées
+- [civic-tech](civic-tech.md) — 26 entrées
 - [transmission](transmission.md) — 25 entrées
 - [interoperability](interoperability.md) — 24 entrées
+- [ai-agents](ai-agents.md) — 23 entrées
 - [api-fication](api-fication.md) — 23 entrées
-- [ai-agents](ai-agents.md) — 22 entrées
+- [open-data](open-data.md) — 23 entrées
+- [devrel](devrel.md) — 22 entrées
 - [mentorat](mentorat.md) — 22 entrées
-- [open-data](open-data.md) — 22 entrées
 - [pedagogy](pedagogy.md) — 22 entrées
-- [devrel](devrel.md) — 21 entrées
 - [devsecops](devsecops.md) — 21 entrées
 - [opt-nc](opt-nc.md) — 19 entrées
 - [innovation](innovation.md) — 17 entrées
@@ -31,8 +31,8 @@ timestamp: '2026-11-21'
 - [human-centric](human-centric.md) — 14 entrées
 - [java](java.md) — 13 entrées
 - [python](python.md) — 13 entrées
+- [speaker](speaker.md) — 13 entrées
 - [knowledge-sharing](knowledge-sharing.md) — 12 entrées
-- [speaker](speaker.md) — 12 entrées
 - [unc-partnership](unc-partnership.md) — 12 entrées
 - [neo4j](neo4j.md) — 11 entrées
 - [saga](saga.md) — 11 entrées
@@ -58,6 +58,7 @@ timestamp: '2026-11-21'
 - [trust-building](trust-building.md) — 7 entrées
 - [delivery-focus](delivery-focus.md) — 6 entrées
 - [direct-report-recommendation](direct-report-recommendation.md) — 6 entrées
+- [hackathon](hackathon.md) — 6 entrées
 - [huggingface](huggingface.md) — 6 entrées
 - [mcp](mcp.md) — 6 entrées
 - [team-lead](team-lead.md) — 6 entrées
@@ -66,7 +67,6 @@ timestamp: '2026-11-21'
 - [cross-company](cross-company.md) — 5 entrées
 - [force-de-proposition](force-de-proposition.md) — 5 entrées
 - [geol](geol.md) — 5 entrées
-- [hackathon](hackathon.md) — 5 entrées
 - [lean](lean.md) — 5 entrées
 - [packaging](packaging.md) — 5 entrées
 - [schemacrawler](schemacrawler.md) — 5 entrées

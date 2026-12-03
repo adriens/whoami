@@ -1,15 +1,16 @@
 ---
 type: Tag
 title: open-data
-description: 22 entrées taguées « open-data »
+description: 23 entrées taguées « open-data »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-11-21'
+timestamp: '2026-12-03'
 ---
 
-Concept transversal reliant 22 entrées du profil.
+Concept transversal reliant 23 entrées du profil.
 
 - [Speaker — NODES 2023 (Conférence internationale Neo4j)](../awards/speaker-nodes-2023-conference-internationale-neo4j.md) — *Award*
+- [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Speaker — Talanoa 2022 / Pacific DataViz Challenge (SPC)](../awards/speaker-talanoa-2022-pacific-dataviz-challenge-spc.md) — *Award*
 - [API-fication calédonienne — SDKs Java & APIs REST](../projects/api-fication-caledonienne-sdks-java-apis-rest.md) — *Project*
 - [Alone With a Stranger — biais de nationalité des LLM open-weight](../projects/alone-with-a-stranger-biais-de-nationalite-des-llm-open-weight.md) — *Project*

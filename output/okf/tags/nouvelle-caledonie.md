@@ -1,15 +1,16 @@
 ---
 type: Tag
 title: nouvelle-caledonie
-description: 42 entrées taguées « nouvelle-caledonie »
+description: 43 entrées taguées « nouvelle-caledonie »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-11-21'
+timestamp: '2026-12-03'
 ---
 
-Concept transversal reliant 42 entrées du profil.
+Concept transversal reliant 43 entrées du profil.
 
 - [Speaker — NODES 2024 (Conférence internationale Neo4j)](../awards/speaker-nodes-2024-conference-internationale-neo4j.md) — *Award*
+- [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Speaker — PMI Horizons Nouméa (Project Management Institute)](../awards/speaker-pmi-horizons-noumea-project-management-institute.md) — *Award*
 - [Speaker — PMI Horizons Nouméa (Project Management Institute)](../awards/speaker-pmi-horizons-noumea-project-management-institute-2.md) — *Award*
 - [Speaker — geol @ Station N (Commissions Data & IA + Cybersécurité)](../awards/speaker-geol-station-n-commissions-data-ia-cybersecurite.md) — *Award*

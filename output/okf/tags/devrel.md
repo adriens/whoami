@@ -1,15 +1,16 @@
 ---
 type: Tag
 title: devrel
-description: 21 entrées taguées « devrel »
+description: 22 entrées taguées « devrel »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-11-21'
+timestamp: '2026-12-03'
 ---
 
-Concept transversal reliant 21 entrées du profil.
+Concept transversal reliant 22 entrées du profil.
 
 - [Speaker — NODES 2024 (Conférence internationale Neo4j)](../awards/speaker-nodes-2024-conference-internationale-neo4j.md) — *Award*
+- [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Speaker — geol @ Station N (Commissions Data & IA + Cybersécurité)](../awards/speaker-geol-station-n-commissions-data-ia-cybersecurite.md) — *Award*
 - [Catalogue d'APIs publiques OPT-NC — Vitrine & produit d'appel](../projects/catalogue-d-apis-publiques-opt-nc-vitrine-produit-d-appel.md) — *Project*
 - [Generative Art — Temps d'attente agences OPT-NC](../projects/generative-art-temps-d-attente-agences-opt-nc.md) — *Project*

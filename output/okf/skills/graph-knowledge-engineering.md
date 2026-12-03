@@ -7,7 +7,7 @@ resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.js
 tags:
 - knowledge-graph
 - neo4j
-timestamp: '2026-11-21'
+timestamp: '2026-12-03'
 ---
 
 **Niveau : Expert**

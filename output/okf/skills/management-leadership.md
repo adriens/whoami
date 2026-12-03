@@ -8,7 +8,7 @@ tags:
 - design-thinking
 - lean
 - scrum
-timestamp: '2026-11-21'
+timestamp: '2026-12-03'
 ---
 
 **Niveau : Expert**
