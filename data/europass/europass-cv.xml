@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Candidate xmlns="http://www.europass.eu/1.0" xmlns:eures="http://www.europass_eures.eu/1.0" xmlns:hr="http://www.hr-xml.org/3" xmlns:oa="http://www.openapplications.org/oagis/9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.europass.eu/1.0 Candidate.xsd">
-  <hr:DocumentID schemeID="whoami-v1.46.0" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
+  <hr:DocumentID schemeID="whoami-v1.47.0" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
   <CandidateSupplier>
-    <hr:PartyID schemeID="whoami-v1.46.0" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
+    <hr:PartyID schemeID="whoami-v1.47.0" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
     <hr:PartyName>Owner</hr:PartyName>
     <PersonContact>
       <PersonName>
@@ -1321,7 +1321,7 @@
       <Title>Compétences transversales</Title>
       <Other>
         <Title>Savoir-être validé par les pairs (Expert)</Title>
-        <Description>&lt;p&gt;Approche centrée sur l&amp;#x27;humain (12 recos), Enthousiasme &amp;amp; dynamisme (14 recos), Disponibilité &amp;amp; réactivité (9 recos), Relations de confiance durables (7 recos), Sens de la livraison (6 recos), Culture d&amp;#x27;équipe (5 recos), Écoute des besoins clients (5 recos), Communication (5 recos), Force de proposition (5 recos)&lt;/p&gt;</Description>
+        <Description>&lt;p&gt;Approche centrée sur l&amp;#x27;humain (12 recos), Enthousiasme &amp;amp; dynamisme (15 recos), Disponibilité &amp;amp; réactivité (9 recos), Relations de confiance durables (7 recos), Sens de la livraison (6 recos), Culture d&amp;#x27;équipe (5 recos), Écoute des besoins clients (5 recos), Communication (5 recos), Force de proposition (5 recos)&lt;/p&gt;</Description>
       </Other>
     </Others>
     <Others>
