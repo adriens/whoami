@@ -7,7 +7,7 @@
   "url": "https://adriens.github.io/whoami/",
   "x-esco-retrieved": "2026-11-15",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.46.0",
+  "x-resume-version": "v1.47.0",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -4937,6 +4937,7 @@
       "x-esco-type": "skill/competence",
       "x-profile-skills": [
         "Savoir-être validé par les pairs",
+        "reference: Quoc-Kim BUI",
         "reference: David BROUSTE",
         "reference: Ludwig MARTIN",
         "reference: Paul Monimeau",
@@ -5810,6 +5811,14 @@
     }
   ],
   "x-endorsements": [
+    {
+      "author": "Quoc-Kim BUI",
+      "date": "2026-12-04",
+      "source": "LinkedIn",
+      "attests": [
+        "http://data.europa.eu/esco/skill/22b7d99d-252f-4572-8e3c-438ea87607eb"
+      ]
+    },
     {
       "author": "Yolande Poirier",
       "date": "2026-07-22",
