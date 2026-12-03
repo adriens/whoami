@@ -9,7 +9,7 @@ description: Architecte et urbaniste des SI au croisement des maths (DEA INRIA S
   levier.
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
 Bundle Open Knowledge Format v0.1 — profil de Adrien Sales.
@@ -26,7 +26,7 @@ Architecte et urbaniste des SI au croisement des maths (DEA INRIA Sophia Antipol
 - [Profile](profile/index.md) — 1 entrées
 - [Projects](projects/index.md) — 35 entrées
 - [Publications](publications/index.md) — 8 entrées
-- [References](references/index.md) — 34 entrées
+- [References](references/index.md) — 35 entrées
 - [Skills](skills/index.md) — 18 entrées
 - [Volunteer](volunteer/index.md) — 5 entrées
 - [Work](work/index.md) — 5 entrées

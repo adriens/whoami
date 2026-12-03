@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: mentorat
-description: 22 entrées taguées « mentorat »
+description: 23 entrées taguées « mentorat »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
-Concept transversal reliant 22 entrées du profil.
+Concept transversal reliant 23 entrées du profil.
 
 - [Mentor Pépite NC 2025 — équipe WAZA lauréate](../awards/mentor-pepite-nc-2025-equipe-waza-laureate.md) — *Award*
 - [Enseignement MIAGE UNC — Module Interopérabilité SI](../projects/enseignement-miage-unc-module-interoperabilite-si.md) — *Project*
@@ -25,6 +25,7 @@ Concept transversal reliant 22 entrées du profil.
 - [Malcolm Bertaina](../references/malcolm-bertaina.md) — *Reference*
 - [Morgan Carré](../references/morgan-carre.md) — *Reference*
 - [Paul Monimeau](../references/paul-monimeau.md) — *Reference*
+- [Quoc-Kim BUI](../references/quoc-kim-bui.md) — *Reference*
 - [Raimanu Pain](../references/raimanu-pain.md) — *Reference*
 - [Romain Pelizzo](../references/romain-pelizzo.md) — *Reference*
 - [Ronny Soutart](../references/ronny-soutart.md) — *Reference*

@@ -4,7 +4,7 @@ title: devrel
 description: 22 entrées taguées « devrel »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
 Concept transversal reliant 22 entrées du profil.

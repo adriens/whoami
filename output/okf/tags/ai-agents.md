@@ -4,7 +4,7 @@ title: ai-agents
 description: 23 entrées taguées « ai-agents »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
 Concept transversal reliant 23 entrées du profil.

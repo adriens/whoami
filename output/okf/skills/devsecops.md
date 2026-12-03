@@ -7,7 +7,7 @@ resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.js
 tags:
 - devsecops
 - geol
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
 **Niveau : Avancé**

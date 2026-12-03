@@ -4,7 +4,7 @@ title: data
 description: 43 entrées taguées « data »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
 Concept transversal reliant 43 entrées du profil.

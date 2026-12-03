@@ -4,7 +4,7 @@ title: Tags
 description: Graphe de concepts (x-tags)
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
 125 concepts transversaux (graphe de connaissances).
@@ -15,33 +15,33 @@ timestamp: '2026-12-03'
 - [pacifique](pacifique.md) — 39 entrées
 - [international](international.md) — 29 entrées
 - [civic-tech](civic-tech.md) — 26 entrées
-- [transmission](transmission.md) — 25 entrées
-- [interoperability](interoperability.md) — 24 entrées
+- [transmission](transmission.md) — 26 entrées
+- [interoperability](interoperability.md) — 25 entrées
 - [ai-agents](ai-agents.md) — 23 entrées
 - [api-fication](api-fication.md) — 23 entrées
+- [mentorat](mentorat.md) — 23 entrées
 - [open-data](open-data.md) — 23 entrées
+- [pedagogy](pedagogy.md) — 23 entrées
 - [devrel](devrel.md) — 22 entrées
-- [mentorat](mentorat.md) — 22 entrées
-- [pedagogy](pedagogy.md) — 22 entrées
 - [devsecops](devsecops.md) — 21 entrées
 - [opt-nc](opt-nc.md) — 19 entrées
 - [innovation](innovation.md) — 17 entrées
-- [pedagogie](pedagogie.md) — 15 entrées
+- [pedagogie](pedagogie.md) — 16 entrées
 - [architecture](architecture.md) — 14 entrées
 - [human-centric](human-centric.md) — 14 entrées
 - [java](java.md) — 13 entrées
 - [python](python.md) — 13 entrées
 - [speaker](speaker.md) — 13 entrées
+- [unc-partnership](unc-partnership.md) — 13 entrées
 - [knowledge-sharing](knowledge-sharing.md) — 12 entrées
-- [unc-partnership](unc-partnership.md) — 12 entrées
 - [neo4j](neo4j.md) — 11 entrées
 - [saga](saga.md) — 11 entrées
+- [student-recommendation](student-recommendation.md) — 11 entrées
+- [tech-enthusiasm](tech-enthusiasm.md) — 11 entrées
 - [duckdb](duckdb.md) — 10 entrées
 - [frugal](frugal.md) — 10 entrées
 - [lasting-impact](lasting-impact.md) — 10 entrées
 - [maintainer](maintainer.md) — 10 entrées
-- [student-recommendation](student-recommendation.md) — 10 entrées
-- [tech-enthusiasm](tech-enthusiasm.md) — 10 entrées
 - [technical-expertise](technical-expertise.md) — 10 entrées
 - [go](go.md) — 9 entrées
 - [knowledge-graph](knowledge-graph.md) — 9 entrées
@@ -76,6 +76,7 @@ timestamp: '2026-12-03'
 - [embeddings](embeddings.md) — 4 entrées
 - [mobile](mobile.md) — 4 entrées
 - [pleasure-to-work-with](pleasure-to-work-with.md) — 4 entrées
+- [pragmatisme-techno](pragmatisme-techno.md) — 4 entrées
 - [projet-tutore](projet-tutore.md) — 4 entrées
 - [solo](solo.md) — 4 entrées
 - [api-design](api-design.md) — 3 entrées
@@ -90,12 +91,12 @@ timestamp: '2026-12-03'
 - [flutter](flutter.md) — 3 entrées
 - [management-agile](management-agile.md) — 3 entrées
 - [manager-recommendation](manager-recommendation.md) — 3 entrées
-- [pragmatisme-techno](pragmatisme-techno.md) — 3 entrées
 - [qualites-humaines](qualites-humaines.md) — 3 entrées
 - [quarkus](quarkus.md) — 3 entrées
 - [scrum](scrum.md) — 3 entrées
 - [veille-technologique](veille-technologique.md) — 3 entrées
 - [accessibility](accessibility.md) — 2 entrées
+- [autonomy](autonomy.md) — 2 entrées
 - [code-quality](code-quality.md) — 2 entrées
 - [debian](debian.md) — 2 entrées
 - [fintech](fintech.md) — 2 entrées
@@ -112,7 +113,6 @@ timestamp: '2026-12-03'
 - [spring](spring.md) — 2 entrées
 - [stage](stage.md) — 2 entrées
 - [upstream-recognition](upstream-recognition.md) — 2 entrées
-- [autonomy](autonomy.md) — 1 entrées
 - [broad-skills](broad-skills.md) — 1 entrées
 - [business-acumen](business-acumen.md) — 1 entrées
 - [comprehension-besoins](comprehension-besoins.md) — 1 entrées

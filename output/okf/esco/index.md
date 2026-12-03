@@ -4,7 +4,7 @@ title: ESCO
 description: Concepts du référentiel européen ESCO
 resource: https://esco.ec.europa.eu/
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
 256 concepts ESCO rattachés au profil (retrieved 2026-11-15).
@@ -124,7 +124,7 @@ timestamp: '2026-12-03'
 - [faire preuve d'humour](faire-preuve-d-humour.md) — 2 entrées
 - [faire preuve de curiosité](faire-preuve-de-curiosite.md) — 1 entrées
 - [faire preuve d’empathie](faire-preuve-dempathie.md) — 13 entrées
-- [faire preuve d’enthousiasme](faire-preuve-denthousiasme.md) — 15 entrées
+- [faire preuve d’enthousiasme](faire-preuve-denthousiasme.md) — 16 entrées
 - [faire preuve d’esprit d’entreprise](faire-preuve-desprit-dentreprise.md) — 1 entrées
 - [favoriser le travail en équipe entre élèves](favoriser-le-travail-en-equipe-entre-eleves.md) — 1 entrées
 - [fournir du contenu multimédia](fournir-du-contenu-multimedia.md) — 1 entrées

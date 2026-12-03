@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: pedagogie
-description: 15 entrées taguées « pedagogie »
+description: 16 entrées taguées « pedagogie »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
-Concept transversal reliant 15 entrées du profil.
+Concept transversal reliant 16 entrées du profil.
 
 - [Clémentine Galin](../references/clementine-galin.md) — *Reference*
 - [Clémentine Galin](../references/clementine-galin-2.md) — *Reference*
@@ -21,6 +21,7 @@ Concept transversal reliant 15 entrées du profil.
 - [Julie Besson](../references/julie-besson.md) — *Reference*
 - [Malcolm Bertaina](../references/malcolm-bertaina.md) — *Reference*
 - [Morgan Carré](../references/morgan-carre.md) — *Reference*
+- [Quoc-Kim BUI](../references/quoc-kim-bui.md) — *Reference*
 - [Raimanu Pain](../references/raimanu-pain.md) — *Reference*
 - [Romain Pelizzo](../references/romain-pelizzo.md) — *Reference*
 - [Thouraya Sakis](../references/thouraya-sakis.md) — *Reference*

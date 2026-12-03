@@ -5,7 +5,7 @@ description: Expert — Imagination, Connexion de domaines éloignés, Pensée t
   Pensée systémique (feedback loops, complexité),…
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
 **Niveau : Expert**

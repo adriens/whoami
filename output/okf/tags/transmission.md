@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: transmission
-description: 25 entrées taguées « transmission »
+description: 26 entrées taguées « transmission »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-03'
+timestamp: '2026-12-04'
 ---
 
-Concept transversal reliant 25 entrées du profil.
+Concept transversal reliant 26 entrées du profil.
 
 - [Mentor Pépite NC 2025 — équipe WAZA lauréate](../awards/mentor-pepite-nc-2025-equipe-waza-laureate.md) — *Award*
 - [Speaker — geol @ Station N (Commissions Data & IA + Cybersécurité)](../awards/speaker-geol-station-n-commissions-data-ia-cybersecurite.md) — *Award*
@@ -28,6 +28,7 @@ Concept transversal reliant 25 entrées du profil.
 - [Malcolm Bertaina](../references/malcolm-bertaina.md) — *Reference*
 - [Morgan Carré](../references/morgan-carre.md) — *Reference*
 - [Paul Monimeau](../references/paul-monimeau.md) — *Reference*
+- [Quoc-Kim BUI](../references/quoc-kim-bui.md) — *Reference*
 - [Raimanu Pain](../references/raimanu-pain.md) — *Reference*
 - [Romain Pelizzo](../references/romain-pelizzo.md) — *Reference*
 - [Ronny Soutart](../references/ronny-soutart.md) — *Reference*
