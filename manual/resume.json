@@ -3084,7 +3084,9 @@
         "Facilitation UX (Visonneau)",
         "Apprenance & intelligence collective — l'apprentissage et le groupe au centre (Lean & Learn, J. Chaize)",
         "Supports pédagogiques vidéo (tutoriels HackAVP, séries MIAGE)",
-        "Scénarios interactifs Killercoda"
+        "Scénarios interactifs Killercoda",
+        "Suivi et évaluation des apprenants",
+        "Recommandation active vers l'emploi (19 recos données)"
       ],
       "x-esco": [
         {
@@ -3273,6 +3275,38 @@
           "covers": [
             "Supports pédagogiques vidéo (tutoriels HackAVP, séries MIAGE)",
             "Scénarios interactifs Killercoda"
+          ]
+        },
+        {
+          "uri": "http://data.europa.eu/esco/skill/3377f3b2-4ba2-457f-b29d-8df59e8cfba8",
+          "label": "observer les progrès d'élèves",
+          "type": "skill/competence",
+          "covers": [
+            "Suivi et évaluation des apprenants"
+          ]
+        },
+        {
+          "uri": "http://data.europa.eu/esco/skill/6fe019dd-027f-45f3-b19c-d27f7ae00980",
+          "label": "évaluer des étudiants",
+          "type": "skill/competence",
+          "covers": [
+            "Suivi et évaluation des apprenants"
+          ]
+        },
+        {
+          "uri": "http://data.europa.eu/esco/skill/71057622-0cc1-4cce-b36c-b32a7071b017",
+          "label": "faciliter l’accès au marché du travail",
+          "type": "skill/competence",
+          "covers": [
+            "Recommandation active vers l'emploi (19 recos données)"
+          ]
+        },
+        {
+          "uri": "http://data.europa.eu/esco/skill/7903f946-aeff-4024-b146-8e48018d4eb9",
+          "label": "aider à une recherche d’emploi",
+          "type": "skill/competence",
+          "covers": [
+            "Recommandation active vers l'emploi (19 recos données)"
           ]
         }
       ],
@@ -6300,9 +6334,9 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.47.0",
+    "version": "v1.47.1",
     "lastModified": "2026-12-04",
     "theme": "elegant",
-    "x-esco-retrieved": "2026-11-15"
+    "x-esco-retrieved": "2026-12-04"
   }
 }
