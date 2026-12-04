@@ -5,9 +5,9 @@
   "name": "Adrien Sales",
   "jobTitle": "Architecte SI & Product Builder | Modélisation · Data · IA Agents | LEAN & Innovation frugale | DevRel",
   "url": "https://adriens.github.io/whoami/",
-  "x-esco-retrieved": "2026-12-04",
+  "x-esco-retrieved": "2026-12-05",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.47.1",
+  "x-resume-version": "v1.48.3",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -160,6 +160,30 @@
         ],
         "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/occupations",
         "x-isco-code": "2310.1.42"
+      },
+      "x-position": "Enseignant vacataire — Module Interopérabilité des SI",
+      "x-organization": "Université de Nouvelle-Calédonie — Master MIAGE (IAE)",
+      "x-volunteer": true
+    },
+    {
+      "@type": "Occupation",
+      "name": "éducateur Montessori/éducatrice Montessori",
+      "occupationalCategory": {
+        "@type": "DefinedTerm",
+        "@id": "http://data.europa.eu/esco/occupation/76a950cb-3def-47f4-895d-555ad138657e",
+        "termCode": "76a950cb-3def-47f4-895d-555ad138657e",
+        "name": [
+          {
+            "@language": "fr",
+            "@value": "éducateur Montessori/éducatrice Montessori"
+          },
+          {
+            "@language": "en",
+            "@value": "Montessori school teacher"
+          }
+        ],
+        "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/occupations",
+        "x-isco-code": "2342.3"
       },
       "x-position": "Enseignant vacataire — Module Interopérabilité des SI",
       "x-organization": "Université de Nouvelle-Calédonie — Master MIAGE (IAE)",
@@ -4047,6 +4071,46 @@
     },
     {
       "@type": "DefinedTerm",
+      "@id": "http://data.europa.eu/esco/skill/8cf27e17-75e3-4ed4-826e-621aae23572d",
+      "termCode": "8cf27e17-75e3-4ed4-826e-621aae23572d",
+      "name": [
+        {
+          "@language": "fr",
+          "@value": "philosophie de Montessori"
+        },
+        {
+          "@language": "en",
+          "@value": "Montessori philosophy"
+        }
+      ],
+      "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
+      "x-esco-type": "knowledge",
+      "x-profile-skills": [
+        "Pédagogie & Transmission"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://data.europa.eu/esco/skill/2c093216-a54d-4106-99d8-aefb68efcc30",
+      "termCode": "2c093216-a54d-4106-99d8-aefb68efcc30",
+      "name": [
+        {
+          "@language": "fr",
+          "@value": "pédagogie Montessori"
+        },
+        {
+          "@language": "en",
+          "@value": "Montessori teaching principles"
+        }
+      ],
+      "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
+      "x-esco-type": "knowledge",
+      "x-profile-skills": [
+        "Pédagogie & Transmission"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
       "@id": "http://data.europa.eu/esco/skill/59eb177a-2f30-4943-8b30-5f87dd51a80d",
       "termCode": "59eb177a-2f30-4943-8b30-5f87dd51a80d",
       "name": [
@@ -5161,6 +5225,7 @@
       "x-esco-type": "skill/competence",
       "x-profile-skills": [
         "Savoir-être validé par les pairs",
+        "reference: Florian JEAN BAPTISTE DIT DOUDOUTE",
         "reference: David BROUSTE",
         "reference: Julie Besson",
         "reference: Paul Monimeau",
@@ -5891,6 +5956,14 @@
     }
   ],
   "x-endorsements": [
+    {
+      "author": "Florian JEAN BAPTISTE DIT DOUDOUTE",
+      "date": "2026-12-05",
+      "source": "Email",
+      "attests": [
+        "http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0"
+      ]
+    },
     {
       "author": "Quoc-Kim BUI",
       "date": "2026-12-04",
