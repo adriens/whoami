@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Candidate xmlns="http://www.europass.eu/1.0" xmlns:eures="http://www.europass_eures.eu/1.0" xmlns:hr="http://www.hr-xml.org/3" xmlns:oa="http://www.openapplications.org/oagis/9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.europass.eu/1.0 Candidate.xsd">
-  <hr:DocumentID schemeID="whoami-v1.48.0" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
+  <hr:DocumentID schemeID="whoami-v1.48.1" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
   <CandidateSupplier>
-    <hr:PartyID schemeID="whoami-v1.48.0" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
+    <hr:PartyID schemeID="whoami-v1.48.1" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
     <hr:PartyName>Owner</hr:PartyName>
     <PersonContact>
       <PersonName>
@@ -1307,7 +1307,7 @@
       <Title>Compétences transversales</Title>
       <Other>
         <Title>Pédagogie &amp; Transmission (Expert)</Title>
-        <Description>&lt;p&gt;Enseignement universitaire (Master MIAGE), Pédagogie Montessori, Mindful Learning (Ellen Langer), Learning by doing, Mentorat de stagiaires, Tuteur industriel (projets tutorés UNC), Pédagogie par projets réels open source / open data, Knowledge sharing, Vulgarisation technique, Why-first (Sinek), Construction du raisonnement plutôt que dictée de la solution, Conception de stages sur mesure (datascience → APIs → mobile, art génératif, IoT), Mentorat à distance full-remote (GitHub issues comme seul canal), Facilitation UX (Visonneau), Apprenance &amp;amp; intelligence collective — l&amp;#x27;apprentissage et le groupe au centre (Lean &amp;amp; Learn, J. Chaize), Supports pédagogiques vidéo (tutoriels HackAVP, séries MIAGE), Scénarios interactifs Killercoda, Suivi et évaluation des apprenants, Recommandation active vers l&amp;#x27;emploi (19 recos données)&lt;/p&gt;</Description>
+        <Description>&lt;p&gt;Enseignement universitaire (Master MIAGE), Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos), Mindful Learning (Ellen Langer), Learning by doing, Mentorat de stagiaires, Tuteur industriel (projets tutorés UNC), Pédagogie par projets réels open source / open data, Knowledge sharing, Vulgarisation technique, Why-first (Sinek), Construction du raisonnement plutôt que dictée de la solution, Conception de stages sur mesure (datascience → APIs → mobile, art génératif, IoT), Mentorat à distance full-remote (GitHub issues comme seul canal), Facilitation UX (Visonneau), Apprenance &amp;amp; intelligence collective — l&amp;#x27;apprentissage et le groupe au centre (Lean &amp;amp; Learn, J. Chaize), Supports pédagogiques vidéo (tutoriels HackAVP, séries MIAGE), Scénarios interactifs Killercoda, Suivi et évaluation des apprenants, Recommandation active vers l&amp;#x27;emploi (19 recos données)&lt;/p&gt;</Description>
       </Other>
     </Others>
     <Others>
