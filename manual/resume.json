@@ -418,6 +418,11 @@
           "uri": "http://data.europa.eu/esco/occupation/1092dd4c-b96b-4b3f-87fe-4a9e8d1937fb",
           "label": "chargé de cours/chargée de cours",
           "code": "2310.1.42"
+        },
+        {
+          "uri": "http://data.europa.eu/esco/occupation/76a950cb-3def-47f4-895d-555ad138657e",
+          "label": "éducateur Montessori/éducatrice Montessori",
+          "code": "2342.3"
         }
       ]
     },
@@ -3175,6 +3180,14 @@
           "uri": "http://data.europa.eu/esco/skill/20c2011f-c389-49cd-972e-a4809db0476c",
           "label": "appliquer la pédagogie Montessori",
           "type": "skill/competence",
+          "covers": [
+            "Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos)"
+          ]
+        },
+        {
+          "uri": "http://data.europa.eu/esco/skill/8cf27e17-75e3-4ed4-826e-621aae23572d",
+          "label": "philosophie de Montessori",
+          "type": "knowledge",
           "covers": [
             "Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos)"
           ]
@@ -6371,7 +6384,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.48.2",
+    "version": "v1.48.3",
     "lastModified": "2026-12-04",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
