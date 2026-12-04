@@ -3069,7 +3069,7 @@
       "level": "Expert",
       "keywords": [
         "Enseignement universitaire (Master MIAGE)",
-        "Pédagogie Montessori",
+        "Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos)",
         "Mindful Learning (Ellen Langer)",
         "Learning by doing",
         "Mentorat de stagiaires",
@@ -3102,7 +3102,7 @@
           "label": "pédagogie",
           "type": "knowledge",
           "covers": [
-            "Pédagogie Montessori",
+            "Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos)",
             "Mindful Learning (Ellen Langer)",
             "Learning by doing",
             "Pédagogie par projets réels open source / open data",
@@ -3176,7 +3176,7 @@
           "label": "appliquer la pédagogie Montessori",
           "type": "skill/competence",
           "covers": [
-            "Pédagogie Montessori"
+            "Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos)"
           ]
         },
         {
@@ -6363,7 +6363,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.48.0",
+    "version": "v1.48.1",
     "lastModified": "2026-12-04",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-04"
