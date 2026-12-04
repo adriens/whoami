@@ -5,9 +5,9 @@
   "name": "Adrien Sales",
   "jobTitle": "Architecte SI & Product Builder | Modélisation · Data · IA Agents | LEAN & Innovation frugale | DevRel",
   "url": "https://adriens.github.io/whoami/",
-  "x-esco-retrieved": "2026-11-15",
+  "x-esco-retrieved": "2026-12-04",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.47.0",
+  "x-resume-version": "v1.47.1",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -4261,6 +4261,86 @@
       ],
       "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
       "x-esco-type": "knowledge",
+      "x-profile-skills": [
+        "Pédagogie & Transmission"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://data.europa.eu/esco/skill/3377f3b2-4ba2-457f-b29d-8df59e8cfba8",
+      "termCode": "3377f3b2-4ba2-457f-b29d-8df59e8cfba8",
+      "name": [
+        {
+          "@language": "fr",
+          "@value": "observer les progrès d'élèves"
+        },
+        {
+          "@language": "en",
+          "@value": "observe student's progress"
+        }
+      ],
+      "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
+      "x-esco-type": "skill/competence",
+      "x-profile-skills": [
+        "Pédagogie & Transmission"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://data.europa.eu/esco/skill/6fe019dd-027f-45f3-b19c-d27f7ae00980",
+      "termCode": "6fe019dd-027f-45f3-b19c-d27f7ae00980",
+      "name": [
+        {
+          "@language": "fr",
+          "@value": "évaluer des étudiants"
+        },
+        {
+          "@language": "en",
+          "@value": "assess students"
+        }
+      ],
+      "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
+      "x-esco-type": "skill/competence",
+      "x-profile-skills": [
+        "Pédagogie & Transmission"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://data.europa.eu/esco/skill/71057622-0cc1-4cce-b36c-b32a7071b017",
+      "termCode": "71057622-0cc1-4cce-b36c-b32a7071b017",
+      "name": [
+        {
+          "@language": "fr",
+          "@value": "faciliter l’accès au marché du travail"
+        },
+        {
+          "@language": "en",
+          "@value": "facilitate job market access"
+        }
+      ],
+      "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
+      "x-esco-type": "skill/competence",
+      "x-profile-skills": [
+        "Pédagogie & Transmission"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://data.europa.eu/esco/skill/7903f946-aeff-4024-b146-8e48018d4eb9",
+      "termCode": "7903f946-aeff-4024-b146-8e48018d4eb9",
+      "name": [
+        {
+          "@language": "fr",
+          "@value": "aider à une recherche d’emploi"
+        },
+        {
+          "@language": "en",
+          "@value": "provide assistance with job search"
+        }
+      ],
+      "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
+      "x-esco-type": "skill/competence",
       "x-profile-skills": [
         "Pédagogie & Transmission"
       ]
