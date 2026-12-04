@@ -1,17 +1,18 @@
 ---
 type: Tag
 title: knowledge-sharing
-description: 12 entrées taguées « knowledge-sharing »
+description: 13 entrées taguées « knowledge-sharing »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-04'
 ---
 
-Concept transversal reliant 12 entrées du profil.
+Concept transversal reliant 13 entrées du profil.
 
 - [Alban Seurat](../references/alban-seurat.md) — *Reference*
 - [Clémentine Galin](../references/clementine-galin.md) — *Reference*
 - [David BROUSTE](../references/david-brouste.md) — *Reference*
+- [Florian JEAN BAPTISTE DIT DOUDOUTE](../references/florian-jean-baptiste-dit-doudoute.md) — *Reference*
 - [Guillaume Bertherat](../references/guillaume-bertherat.md) — *Reference*
 - [James Langeron](../references/james-langeron.md) — *Reference*
 - [Jean Paul OLIVE](../references/jean-paul-olive.md) — *Reference*

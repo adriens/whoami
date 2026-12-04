@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: interoperability
-description: 25 entrées taguées « interoperability »
+description: 26 entrées taguées « interoperability »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-04'
 ---
 
-Concept transversal reliant 25 entrées du profil.
+Concept transversal reliant 26 entrées du profil.
 
 - [Speaker — PMI Horizons Nouméa (Project Management Institute)](../awards/speaker-pmi-horizons-noumea-project-management-institute.md) — *Award*
 - [API domaine.nc — Création de l'interopérabilité des noms de domaine .NC](../projects/api-domaine-nc-creation-de-l-interoperabilite-des-noms-de-domaine-nc.md) — *Project*
@@ -25,6 +25,7 @@ Concept transversal reliant 25 entrées du profil.
 - [Clémentine Galin](../references/clementine-galin-2.md) — *Reference*
 - [Cédric Pitout](../references/cedric-pitout.md) — *Reference*
 - [Dévi Bergès](../references/devi-berges-2.md) — *Reference*
+- [Florian JEAN BAPTISTE DIT DOUDOUTE](../references/florian-jean-baptiste-dit-doudoute.md) — *Reference*
 - [James Langeron](../references/james-langeron.md) — *Reference*
 - [Quoc-Kim BUI](../references/quoc-kim-bui.md) — *Reference*
 - [Raimanu Pain](../references/raimanu-pain.md) — *Reference*

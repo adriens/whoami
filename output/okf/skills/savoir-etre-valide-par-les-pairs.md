@@ -10,7 +10,7 @@ timestamp: '2026-12-04'
 
 **Niveau : Expert**
 
-Mots-clés : Approche centrée sur l'humain (12 recos), Enthousiasme & dynamisme (15 recos), Disponibilité & réactivité (9 recos), Relations de confiance durables (7 recos), Sens de la livraison (6 recos), Culture d'équipe (5 recos), Écoute des besoins clients (5 recos), Communication (5 recos), Force de proposition (5 recos)
+Mots-clés : Approche centrée sur l'humain (12 recos), Enthousiasme & dynamisme (15 recos), Disponibilité & réactivité (9 recos), Relations de confiance durables (7 recos), Sens de la livraison (6 recos), Culture d'équipe (6 recos), Écoute des besoins clients (5 recos), Communication (5 recos), Force de proposition (5 recos)
 
 **Compétences ESCO :**
 - [faire preuve d’empathie](../esco/faire-preuve-dempathie.md) — *skill/competence*

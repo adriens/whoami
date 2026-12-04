@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: pedagogy
-description: 23 entrées taguées « pedagogy »
+description: 24 entrées taguées « pedagogy »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-04'
 ---
 
-Concept transversal reliant 23 entrées du profil.
+Concept transversal reliant 24 entrées du profil.
 
 - [Admissible au CAPES externe de Mathématiques](../awards/admissible-au-capes-externe-de-mathematiques.md) — *Award*
 - [Mentor Pépite NC 2025 — équipe WAZA lauréate](../awards/mentor-pepite-nc-2025-equipe-waza-laureate.md) — *Award*
@@ -22,6 +22,7 @@ Concept transversal reliant 23 entrées du profil.
 - [Clémentine Galin](../references/clementine-galin-2.md) — *Reference*
 - [Dévi Bergès](../references/devi-berges.md) — *Reference*
 - [Dévi Bergès](../references/devi-berges-2.md) — *Reference*
+- [Florian JEAN BAPTISTE DIT DOUDOUTE](../references/florian-jean-baptiste-dit-doudoute.md) — *Reference*
 - [James Langeron](../references/james-langeron.md) — *Reference*
 - [Jean Paul OLIVE](../references/jean-paul-olive.md) — *Reference*
 - [José GOUE](../references/jose-goue.md) — *Reference*

@@ -243,7 +243,7 @@ timestamp: '2026-12-04'
 - [transmettre les techniques d’un métier](transmettre-les-techniques-dun-metier.md) — 1 entrées
 - [travailler avec des environnements d’apprentissage virtuels](travailler-avec-des-environnements-dapprentissage-virtuels.md) — 1 entrées
 - [travailler de manière autonome](travailler-de-maniere-autonome.md) — 1 entrées
-- [travailler en équipe](travailler-en-equipe.md) — 6 entrées
+- [travailler en équipe](travailler-en-equipe.md) — 7 entrées
 - [trouver des solutions à des problèmes d'information](trouver-des-solutions-a-des-problemes-d-information.md) — 1 entrées
 - [utiliser des bibliothèques logicielles](utiliser-des-bibliotheques-logicielles.md) — 1 entrées
 - [utiliser des langages de balisage](utiliser-des-langages-de-balisage.md) — 1 entrées
