@@ -7,7 +7,7 @@ tags: []
 timestamp: '2026-12-04'
 ---
 
-256 concepts ESCO rattachés au profil (retrieved 2026-11-15).
+260 concepts ESCO rattachés au profil (retrieved 2026-12-04).
 
 ## Métiers
 
@@ -44,6 +44,7 @@ timestamp: '2026-12-04'
 - [administrer un système de gestion de bases de données relationnelles](administrer-un-systeme-de-gestion-de-bases-de-donnees-relationnelles.md) — 1 entrées
 - [agir de manière fiable](agir-de-maniere-fiable.md) — 10 entrées
 - [aider des étudiants dans leur apprentissage](aider-des-etudiants-dans-leur-apprentissage.md) — 1 entrées
+- [aider à une recherche d’emploi](aider-a-une-recherche-demploi.md) — 1 entrées
 - [algorithmes](algorithmes.md) — 1 entrées
 - [aligner le logiciel sur l’architecture du système](aligner-le-logiciel-sur-larchitecture-du-systeme.md) — 1 entrées
 - [allemand](allemand.md) — 1 entrées
@@ -120,6 +121,7 @@ timestamp: '2026-12-04'
 - [entretenir des relations avec des fournisseurs](entretenir-des-relations-avec-des-fournisseurs.md) — 1 entrées
 - [espagnol](espagnol.md) — 1 entrées
 - [exploration de données](exploration-de-donnees.md) — 1 entrées
+- [faciliter l’accès au marché du travail](faciliter-lacces-au-marche-du-travail.md) — 1 entrées
 - [faire des commentaires constructifs](faire-des-commentaires-constructifs.md) — 1 entrées
 - [faire preuve d'humour](faire-preuve-d-humour.md) — 2 entrées
 - [faire preuve de curiosité](faire-preuve-de-curiosite.md) — 1 entrées
@@ -179,6 +181,7 @@ timestamp: '2026-12-04'
 - [normaliser les données](normaliser-les-donnees.md) — 1 entrées
 - [normes de sécurité des TIC](normes-de-securite-des-tic.md) — 1 entrées
 - [normes d’accessibilité TIC](normes-daccessibilite-tic.md) — 1 entrées
+- [observer les progrès d'élèves](observer-les-progres-d-eleves.md) — 1 entrées
 - [outils de développement de bases de données](outils-de-developpement-de-bases-de-donnees.md) — 1 entrées
 - [outils de gestion de configuration logicielle](outils-de-gestion-de-configuration-logicielle.md) — 2 entrées
 - [outils d’extraction de transformation et de chargement](outils-dextraction-de-transformation-et-de-chargement.md) — 1 entrées
@@ -269,4 +272,5 @@ timestamp: '2026-12-04'
 - [établir des relations de collaboration](etablir-des-relations-de-collaboration.md) — 8 entrées
 - [évaluer des données, des informations et des contenus numériques](evaluer-des-donnees-des-informations-et-des-contenus-numeriques.md) — 2 entrées
 - [évaluer des informations](evaluer-des-informations.md) — 2 entrées
+- [évaluer des étudiants](evaluer-des-etudiants.md) — 1 entrées
 - [évaluer les performances de collaborateurs de l’organisation](evaluer-les-performances-de-collaborateurs-de-lorganisation.md) — 1 entrées
