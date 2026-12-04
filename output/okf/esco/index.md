@@ -7,7 +7,7 @@ tags: []
 timestamp: '2026-12-04'
 ---
 
-261 concepts ESCO rattachés au profil (retrieved 2026-12-05).
+263 concepts ESCO rattachés au profil (retrieved 2026-12-05).
 
 ## Métiers
 
@@ -23,6 +23,7 @@ timestamp: '2026-12-04'
 - [professeur de mathématiques](professeur-de-mathematiques.md) — 1 entrées
 - [responsable des logiciels](responsable-des-logiciels.md) — 3 entrées
 - [scientifique des données](scientifique-des-donnees.md) — 1 entrées
+- [éducateur Montessori](educateur-montessori.md) — 1 entrées
 
 ## Compétences & connaissances
 
@@ -188,6 +189,7 @@ timestamp: '2026-12-04'
 - [participer à des échanges au moyen de technologies numériques](participer-a-des-echanges-au-moyen-de-technologies-numeriques.md) — 1 entrées
 - [penser de manière proactive](penser-de-maniere-proactive.md) — 7 entrées
 - [pensée systémique](pensee-systemique.md) — 1 entrées
+- [philosophie de Montessori](philosophie-de-montessori.md) — 1 entrées
 - [philosophies d’amélioration continue](philosophies-damelioration-continue.md) — 1 entrées
 - [planifier des évènements](planifier-des-evenements.md) — 1 entrées
 - [principes de l’intelligence artificielle](principes-de-lintelligence-artificielle.md) — 2 entrées

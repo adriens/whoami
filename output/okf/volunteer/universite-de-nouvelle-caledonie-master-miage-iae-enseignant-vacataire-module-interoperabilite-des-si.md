@@ -36,5 +36,6 @@ Enseignement exercé entièrement sur temps personnel, le soir après le travail
 
 **Métiers ESCO :**
 - [chargé de cours](../esco/charge-de-cours.md) — *ISCO 2310.1.42*
+- [éducateur Montessori](../esco/educateur-montessori.md) — *ISCO 2342.3*
 
 **Tags :** [civic-tech](../tags/civic-tech.md), [interoperability](../tags/interoperability.md), [mentor](../tags/mentor.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-data](../tags/open-data.md), [open-source](../tags/open-source.md), [pacifique](../tags/pacifique.md), [pedagogy](../tags/pedagogy.md)

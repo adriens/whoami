@@ -24,6 +24,7 @@ Mots-clés : Enseignement universitaire (Master MIAGE), Pédagogie Montessori �
 - [encourager le renforcement d’équipe](../esco/encourager-le-renforcement-dequipe.md) — *skill/competence*
 - [enseigner l’informatique](../esco/enseigner-linformatique.md) — *skill/competence*
 - [appliquer la pédagogie Montessori](../esco/appliquer-la-pedagogie-montessori.md) — *skill/competence*
+- [philosophie de Montessori](../esco/philosophie-de-montessori.md) — *knowledge*
 - [pédagogie Montessori](../esco/pedagogie-montessori.md) — *knowledge*
 - [appliquer des stratégies pédagogiques](../esco/appliquer-des-strategies-pedagogiques.md) — *skill/competence*
 - [enseigner en présentant des exemples personnels](../esco/enseigner-en-presentant-des-exemples-personnels.md) — *skill/competence*
