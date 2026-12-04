@@ -3180,6 +3180,14 @@
           ]
         },
         {
+          "uri": "http://data.europa.eu/esco/skill/2c093216-a54d-4106-99d8-aefb68efcc30",
+          "label": "pédagogie Montessori",
+          "type": "knowledge",
+          "covers": [
+            "Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos)"
+          ]
+        },
+        {
           "uri": "http://data.europa.eu/esco/skill/59eb177a-2f30-4943-8b30-5f87dd51a80d",
           "label": "appliquer des stratégies pédagogiques",
           "type": "skill/competence",
@@ -6363,9 +6371,9 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.48.1",
+    "version": "v1.48.2",
     "lastModified": "2026-12-04",
     "theme": "elegant",
-    "x-esco-retrieved": "2026-12-04"
+    "x-esco-retrieved": "2026-12-05"
   }
 }
