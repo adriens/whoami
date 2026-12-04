@@ -7,7 +7,7 @@ tags: []
 timestamp: '2026-12-04'
 ---
 
-260 concepts ESCO rattachés au profil (retrieved 2026-12-04).
+261 concepts ESCO rattachés au profil (retrieved 2026-12-05).
 
 ## Métiers
 
@@ -204,6 +204,7 @@ timestamp: '2026-12-04'
 - [présenter des rapports](presenter-des-rapports.md) — 1 entrées
 - [présider une réunion](presider-une-reunion.md) — 1 entrées
 - [pédagogie](pedagogie.md) — 1 entrées
+- [pédagogie Montessori](pedagogie-montessori.md) — 1 entrées
 - [recenser des besoins et déterminer leurs solutions technologiques](recenser-des-besoins-et-determiner-leurs-solutions-technologiques.md) — 1 entrées
 - [recommander des méthodes d'apprentissage](recommander-des-methodes-d-apprentissage.md) — 1 entrées
 - [recruter des employés](recruter-des-employes.md) — 1 entrées

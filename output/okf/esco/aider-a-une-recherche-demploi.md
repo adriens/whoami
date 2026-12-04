@@ -4,7 +4,7 @@ title: aider à une recherche d’emploi
 description: ESCO skill — skill/competence
 resource: http://data.europa.eu/esco/skill/7903f946-aeff-4024-b146-8e48018d4eb9
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-05'
 ---
 
 Concept du référentiel européen ESCO (skill/competence) relié à 1 entrées du profil.

@@ -4,7 +4,7 @@ title: chargé de mission
 description: ESCO occupation — ISCO 2422.10
 resource: http://data.europa.eu/esco/occupation/caf7b8fb-b2d6-46b7-bffa-bea7f8e4aed8
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-05'
 ---
 
 Concept du référentiel européen ESCO (ISCO 2422.10) relié à 1 entrées du profil.

@@ -4,7 +4,7 @@ title: évaluer des étudiants
 description: ESCO skill — skill/competence
 resource: http://data.europa.eu/esco/skill/6fe019dd-027f-45f3-b19c-d27f7ae00980
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-05'
 ---
 
 Concept du référentiel européen ESCO (skill/competence) relié à 1 entrées du profil.

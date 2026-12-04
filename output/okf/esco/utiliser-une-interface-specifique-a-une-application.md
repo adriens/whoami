@@ -4,7 +4,7 @@ title: utiliser une interface spécifique à une application
 description: ESCO skill — skill/competence
 resource: http://data.europa.eu/esco/skill/04fe962b-4017-4eb7-9139-7d69b6922bc9
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-05'
 ---
 
 Concept du référentiel européen ESCO (skill/competence) relié à 1 entrées du profil.
