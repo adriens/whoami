@@ -116,6 +116,7 @@ Le schéma JSON Resume accepte des propriétés additionnelles. Les champs `x-*`
 | `x-tags` | toutes les sections (sauf `interests`) | Filtrage cross-section pour générer versions light par offre |
 | `x-context` | `interests` | `personal` / `pro` / `mixed` — filtrer interests pour version pro |
 | `x-position`, `x-relationship`, `x-date`, `x-source`, `x-url`, `x-language`, `x-context` | `references` | Traçabilité et filtrage (`x-url` pour sources non-LinkedIn : YouTube, etc.) |
+| `x-profile-url` | `references` | Profil public du **recommandant** (ex. `https://www.linkedin.com/in/<slug>/`) — distinct de `x-url` (source de la reco) ; renseigné quand Adrien le fournit, miroir `profile_url` dans le frontmatter `.md` |
 | `x-label-url` | `education` | URL du label/accréditation (ex: CGE) |
 | `x-nace` | `work` | Secteur de l'**employeur** (pas du rôle) : section NACE Rev. 2 `A`–`U` (ex. OPT-NC `J`, Experian `K`) — utilisé par l'export Europass |
 | `x-featured` | `references` | `true` = reco mise en avant (texte intégral dans la section « Recommandations » du CV Europass) — choisie par Adrien pour sa qualité, ~1-3 par type de relation |
@@ -149,6 +150,7 @@ LinkedIn duplique souvent les lignes (Nom doublé, headline doublée, date+relat
 - **Texte intégral** → `reference` (langue originale, `\n` pour paragraphes)
 - **Langue détectée** → `x-language` (`fr` / `en`)
 - Toujours : `x-source: "LinkedIn"`
+- **Profil LinkedIn du recommandant** (si fourni) → `x-profile-url` (+ `profile_url` dans le `.md` miroir) — le demander à Adrien s'il ne l'a pas collé
 
 ### 2. Mapper la relation
 
