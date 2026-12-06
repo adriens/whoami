@@ -6,6 +6,7 @@ relationship: "Étudiant M2 MIAGE UNC — Adrien intervenant pédagogique (UE In
 date: 2026-12-07
 lang: fr
 source: LinkedIn
+profile_url: https://www.linkedin.com/in/florian-jean-baptiste-dit-doudoute-28950121b/
 tags: [student-recommendation, pedagogie, pedagogy, transmission, mentorat, interoperability, autonomy, knowledge-sharing, team-culture, exploration-techno, unc-partnership, lasting-impact]
 ---
 
