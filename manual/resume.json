@@ -4113,11 +4113,11 @@
   "references": [
     {
       "name": "Florian JEAN BAPTISTE DIT DOUDOUTE",
-      "reference": "Je voulais aussi te remercier pour le cours. J’ai bien aimé le fait qu’on soit libres d’avancer et de tester des choses, tout en faisant régulièrement des points avec la classe pour partager nos découvertes et nos difficultés.\n\nÇa change des cours habituels et je trouve que ça se rapproche vraiment du monde professionnel. De mon côté, ça m’a donné envie de continuer à découvrir de nouvelles technos et m'améliorer d'un point de vue technique et humain.\n\nJe me rappelle du premier cours où personne n’avait vraiment une idée précise de ce qu’était l’interopérabilité. Au fil du temps, on a réussi à faire fonctionner nos outils ensemble, chacun avec ses contraintes. C’était bien de voir que personne ne restait dans son coin : chacun venait présenter ses idées, expliquer ce qu’il comptait faire et échanger avec les autres sur sa vision du projet.\n\nMerci encore pour tes conseils et ton accompagnement qui m’ont bien aidé durant ce parcours.",
+      "reference": "Bonjour à tous,\n\nUn prof qui donne envie d’apprendre et d’aller plus loin, ça mérite un petit retour quand même 😁.\n\nJ’ai eu Adrien comme prof d’interopérabilité en master MIAGE et j’ai vraiment apprécié sa façon de faire cours.\n\nJe me rappelle du premier cours où on ne savait pas vraiment expliquer ce qu’était l’interopérabilité. Au fur et à mesure, on a réussi à faire fonctionner nos outils ensemble, avec les contraintes de chacun.\n\nCe que j’ai aimé, c’est la liberté de tester des choses et les points réguliers avec la classe. Chacun venait partager ses idées, montrer ce qu’il avait fait et expliquer ses difficultés. On apprenait aussi en voyant ce que les autres proposaient.\n\nÇa change des cours habituels et ça se rapproche de ce qu’on retrouve en entreprise. Pour ma part, ça m’a donné envie de découvrir de nouvelles technos et de continuer à me donner a fond pour la suite de ma carrière.\n\nMerci Adrien pour tes conseils et ton accompagnement. J’espère qu’on aura l’occasion de se recroiser dans le milieu professionnel.",
       "x-position": "Étudiant M2 MIAGE UNC",
       "x-relationship": "Étudiant M2 MIAGE UNC — Adrien intervenant pédagogique (UE Interopérabilité des SI, promo 2026)",
-      "x-date": "2026-12-05",
-      "x-source": "Email",
+      "x-date": "2026-12-07",
+      "x-source": "LinkedIn",
       "x-language": "fr",
       "x-tags": [
         "student-recommendation",
@@ -4130,7 +4130,8 @@
         "knowledge-sharing",
         "team-culture",
         "exploration-techno",
-        "unc-partnership"
+        "unc-partnership",
+        "lasting-impact"
       ],
       "x-esco": [
         {
@@ -6384,8 +6385,8 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.48.3",
-    "lastModified": "2026-12-04",
+    "version": "v1.48.4",
+    "lastModified": "2026-12-07",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
   }
