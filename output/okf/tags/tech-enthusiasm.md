@@ -4,7 +4,7 @@ title: tech-enthusiasm
 description: 11 entrées taguées « tech-enthusiasm »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-07'
 ---
 
 Concept transversal reliant 11 entrées du profil.

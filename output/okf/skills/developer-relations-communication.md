@@ -5,7 +5,7 @@ description: Expert — Talks internationaux, YouTube, Dev.to, Documentation, Vu
   Storytelling, Data Storytelling, Community buildin…
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-07'
 ---
 
 **Niveau : Expert**

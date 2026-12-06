@@ -4,7 +4,7 @@ title: autonomy
 description: 3 entrées taguées « autonomy »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-07'
 ---
 
 Concept transversal reliant 3 entrées du profil.

@@ -4,7 +4,7 @@ title: Tags
 description: Graphe de concepts (x-tags)
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-07'
 ---
 
 125 concepts transversaux (graphe de connaissances).
@@ -35,12 +35,12 @@ timestamp: '2026-12-04'
 - [python](python.md) — 13 entrées
 - [speaker](speaker.md) — 13 entrées
 - [student-recommendation](student-recommendation.md) — 12 entrées
+- [lasting-impact](lasting-impact.md) — 11 entrées
 - [neo4j](neo4j.md) — 11 entrées
 - [saga](saga.md) — 11 entrées
 - [tech-enthusiasm](tech-enthusiasm.md) — 11 entrées
 - [duckdb](duckdb.md) — 10 entrées
 - [frugal](frugal.md) — 10 entrées
-- [lasting-impact](lasting-impact.md) — 10 entrées
 - [maintainer](maintainer.md) — 10 entrées
 - [technical-expertise](technical-expertise.md) — 10 entrées
 - [go](go.md) — 9 entrées

@@ -4,7 +4,7 @@ title: mentorat
 description: 24 entrées taguées « mentorat »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-07'
 ---
 
 Concept transversal reliant 24 entrées du profil.

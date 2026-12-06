@@ -4,7 +4,7 @@ title: student-recommendation
 description: 12 entrées taguées « student-recommendation »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-07'
 ---
 
 Concept transversal reliant 12 entrées du profil.

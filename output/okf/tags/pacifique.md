@@ -4,7 +4,7 @@ title: pacifique
 description: 39 entrées taguées « pacifique »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-07'
 ---
 
 Concept transversal reliant 39 entrées du profil.

@@ -4,7 +4,7 @@ title: interoperability
 description: 26 entrées taguées « interoperability »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-04'
+timestamp: '2026-12-07'
 ---
 
 Concept transversal reliant 26 entrées du profil.
