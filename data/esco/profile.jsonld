@@ -7,7 +7,7 @@
   "url": "https://adriens.github.io/whoami/",
   "x-esco-retrieved": "2026-12-05",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.48.3",
+  "x-resume-version": "v1.48.4",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -5958,8 +5958,8 @@
   "x-endorsements": [
     {
       "author": "Florian JEAN BAPTISTE DIT DOUDOUTE",
-      "date": "2026-12-05",
-      "source": "Email",
+      "date": "2026-12-07",
+      "source": "LinkedIn",
       "attests": [
         "http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0"
       ]
