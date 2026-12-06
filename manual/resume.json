@@ -4119,6 +4119,7 @@
       "x-date": "2026-12-07",
       "x-source": "LinkedIn",
       "x-language": "fr",
+      "x-profile-url": "https://www.linkedin.com/in/florian-jean-baptiste-dit-doudoute-28950121b/",
       "x-tags": [
         "student-recommendation",
         "pedagogie",
@@ -6385,7 +6386,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.48.4",
+    "version": "v1.48.5",
     "lastModified": "2026-12-07",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
