@@ -13,7 +13,7 @@ timestamp: '2026-12-09'
 
 **Niveau : Avancé**
 
-Mots-clés : Kaggle, Python, Pandas, DuckDB, Web scraping, Open Data, Création et publication de datasets open data (Kaggle, Hugging Face), Hackathons, uv, poetry, PyPI, PyPI maintainer, Détection d'anomalies (XGBoost, k-means — PRIX.NC), Référentiel métiers & compétences OPT-NC en open data (DuckDB, SQLite, Hugging Face), Alignement de corpus sur référentiels (ESCO, ROME, ISCO), Civic tech & open data citoyenne NC (odata-ncl, réutilisations data.gouv.nc, SDKs ouverts sur des services publics locaux : ColisNC, edb-noumea, domaine.nc), Évaluation de l'écosystème open data NC sur un cadre international (Global Data Barometer 2021, CPS — analyse documentaire)
+Mots-clés : Kaggle, Python, Pandas, DuckDB, Web scraping, Open Data, Création et publication de datasets open data (Kaggle, Hugging Face), Hackathons, uv, poetry, PyPI, PyPI maintainer, Détection d'anomalies (XGBoost, k-means — PRIX.NC), Référentiel métiers & compétences OPT-NC en open data (DuckDB, SQLite, Hugging Face), Alignement de corpus sur référentiels (ESCO, ROME, ISCO), Civic tech & open data citoyenne NC (odata-ncl, réutilisations data.gouv.nc, SDKs ouverts sur des services publics locaux : ColisNC, edb-noumea, domaine.nc), Ambassadeur open data auprès du tissu économique calédonien (CCI NC, a ouvert la série Open Data NC), Évaluation de l'écosystème open data NC sur un cadre international (Global Data Barometer 2021, CPS — analyse documentaire)
 
 **Compétences ESCO :**
 - [Python (programmation informatique)](../esco/python-programmation-informatique.md) — *knowledge*

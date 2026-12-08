@@ -1,14 +1,15 @@
 ---
 type: Tag
 title: api-fication
-description: 23 entrées taguées « api-fication »
+description: 24 entrées taguées « api-fication »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 23 entrées du profil.
+Concept transversal reliant 24 entrées du profil.
 
+- [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [API domaine.nc — Création de l'interopérabilité des noms de domaine .NC](../projects/api-domaine-nc-creation-de-l-interoperabilite-des-noms-de-domaine-nc.md) — *Project*
 - [API-fication calédonienne — SDKs Java & APIs REST](../projects/api-fication-caledonienne-sdks-java-apis-rest.md) — *Project*
 - [Catalogue d'APIs publiques OPT-NC — Vitrine & produit d'appel](../projects/catalogue-d-apis-publiques-opt-nc-vitrine-produit-d-appel.md) — *Project*

@@ -14,6 +14,9 @@ tags:
 - interoperability
 - lean
 - frugal
+- api-fication
+- innovation
+- continuous-improvement
 - data
 - pacifique
 - nouvelle-caledonie
@@ -24,4 +27,4 @@ Speaker invité, unique talk et premier intervenant de la série : a inauguré l
 
 *Décerné par : CCI Nouvelle-Calédonie — Communauté Open Data NC*
 
-**Tags :** [ai-agents](../tags/ai-agents.md), [civic-tech](../tags/civic-tech.md), [data](../tags/data.md), [devrel](../tags/devrel.md), [frugal](../tags/frugal.md), [hackathon](../tags/hackathon.md), [interoperability](../tags/interoperability.md), [lean](../tags/lean.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-data](../tags/open-data.md), [pacifique](../tags/pacifique.md), [speaker](../tags/speaker.md)
+**Tags :** [ai-agents](../tags/ai-agents.md), [api-fication](../tags/api-fication.md), [civic-tech](../tags/civic-tech.md), [continuous-improvement](../tags/continuous-improvement.md), [data](../tags/data.md), [devrel](../tags/devrel.md), [frugal](../tags/frugal.md), [hackathon](../tags/hackathon.md), [innovation](../tags/innovation.md), [interoperability](../tags/interoperability.md), [lean](../tags/lean.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-data](../tags/open-data.md), [pacifique](../tags/pacifique.md), [speaker](../tags/speaker.md)

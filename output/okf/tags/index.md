@@ -17,15 +17,15 @@ timestamp: '2026-12-09'
 - [interoperability](interoperability.md) — 27 entrées
 - [transmission](transmission.md) — 27 entrées
 - [civic-tech](civic-tech.md) — 26 entrées
+- [api-fication](api-fication.md) — 24 entrées
 - [mentorat](mentorat.md) — 24 entrées
 - [pedagogy](pedagogy.md) — 24 entrées
 - [ai-agents](ai-agents.md) — 23 entrées
-- [api-fication](api-fication.md) — 23 entrées
 - [open-data](open-data.md) — 23 entrées
 - [devrel](devrel.md) — 22 entrées
 - [devsecops](devsecops.md) — 21 entrées
 - [opt-nc](opt-nc.md) — 19 entrées
-- [innovation](innovation.md) — 17 entrées
+- [innovation](innovation.md) — 18 entrées
 - [pedagogie](pedagogie.md) — 17 entrées
 - [architecture](architecture.md) — 14 entrées
 - [human-centric](human-centric.md) — 14 entrées
@@ -72,6 +72,7 @@ timestamp: '2026-12-09'
 - [packaging](packaging.md) — 5 entrées
 - [schemacrawler](schemacrawler.md) — 5 entrées
 - [architecture-logicielle](architecture-logicielle.md) — 4 entrées
+- [continuous-improvement](continuous-improvement.md) — 4 entrées
 - [dynamism](dynamism.md) — 4 entrées
 - [embeddings](embeddings.md) — 4 entrées
 - [exploration-techno](exploration-techno.md) — 4 entrées
@@ -83,7 +84,6 @@ timestamp: '2026-12-09'
 - [api-design](api-design.md) — 3 entrées
 - [autonomy](autonomy.md) — 3 entrées
 - [community-contribution](community-contribution.md) — 3 entrées
-- [continuous-improvement](continuous-improvement.md) — 3 entrées
 - [data-science](data-science.md) — 3 entrées
 - [database](database.md) — 3 entrées
 - [design-thinking](design-thinking.md) — 3 entrées

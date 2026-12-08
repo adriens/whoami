@@ -1,14 +1,15 @@
 ---
 type: Tag
 title: innovation
-description: 17 entrées taguées « innovation »
+description: 18 entrées taguées « innovation »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 17 entrées du profil.
+Concept transversal reliant 18 entrées du profil.
 
+- [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Lecture](../interests/lecture.md) — *Interest*
 - [MIT Media Lab, créativité & jeux — LinkedIn Pulse](../publications/mit-media-lab-creativite-jeux-linkedin-pulse.md) — *Publication*
 - [Clémentine Galin](../references/clementine-galin-2.md) — *Reference*
