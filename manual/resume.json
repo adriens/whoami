@@ -597,6 +597,9 @@
         "interoperability",
         "lean",
         "frugal",
+        "api-fication",
+        "innovation",
+        "continuous-improvement",
         "data",
         "pacifique",
         "nouvelle-caledonie"
@@ -2111,6 +2114,7 @@
         "Référentiel métiers & compétences OPT-NC en open data (DuckDB, SQLite, Hugging Face)",
         "Alignement de corpus sur référentiels (ESCO, ROME, ISCO)",
         "Civic tech & open data citoyenne NC (odata-ncl, réutilisations data.gouv.nc, SDKs ouverts sur des services publics locaux : ColisNC, edb-noumea, domaine.nc)",
+        "Ambassadeur open data auprès du tissu économique calédonien (CCI NC, a ouvert la série Open Data NC)",
         "Évaluation de l'écosystème open data NC sur un cadre international (Global Data Barometer 2021, CPS — analyse documentaire)"
       ],
       "x-esco": [
@@ -2213,7 +2217,8 @@
           "covers": [
             "Open Data",
             "Civic tech & open data citoyenne NC (odata-ncl, réutilisations data.gouv.nc, SDKs ouverts sur des services publics locaux : ColisNC, edb-noumea, domaine.nc)",
-            "Évaluation de l'écosystème open data NC sur un cadre international (Global Data Barometer 2021, CPS — analyse documentaire)"
+            "Évaluation de l'écosystème open data NC sur un cadre international (Global Data Barometer 2021, CPS — analyse documentaire)",
+            "Ambassadeur open data auprès du tissu économique calédonien (CCI NC, a ouvert la série Open Data NC)"
           ]
         },
         {
@@ -2552,6 +2557,7 @@
       "level": "Expert",
       "keywords": [
         "Talks internationaux",
+        "Talks institutionnels en Nouvelle-Calédonie (CCI NC, Station N, PMI, Tech&Co)",
         "YouTube",
         "Dev.to",
         "Documentation",
@@ -2578,7 +2584,8 @@
             "Talks internationaux",
             "Pitching interne",
             "Tech advocacy interne",
-            "Démos live & unboxings de releases"
+            "Démos live & unboxings de releases",
+            "Talks institutionnels en Nouvelle-Calédonie (CCI NC, Station N, PMI, Tech&Co)"
           ]
         },
         {
@@ -2625,7 +2632,8 @@
           "label": "créer un réseau professionnel",
           "type": "skill/competence",
           "covers": [
-            "Community building"
+            "Community building",
+            "Talks institutionnels en Nouvelle-Calédonie (CCI NC, Station N, PMI, Tech&Co)"
           ]
         },
         {
@@ -2798,6 +2806,7 @@
         "LEAN",
         "5S",
         "Management visuel",
+        "Kaizen appliqué à la donnée — boucle publier → analyser → feedback humain et machine → changer les pratiques (#HackAVP)",
         "Management libéré",
         "Intelligence collective au centre du processus — faire progresser l'équipe collectivement (Lean & Learn, J. Chaize)",
         "Running Lean",
@@ -2969,7 +2978,8 @@
           "covers": [
             "LEAN",
             "5S",
-            "Management visuel"
+            "Management visuel",
+            "Kaizen appliqué à la donnée — boucle publier → analyser → feedback humain et machine → changer les pratiques (#HackAVP)"
           ]
         },
         {
@@ -6389,7 +6399,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.48.7",
+    "version": "v1.48.8",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
