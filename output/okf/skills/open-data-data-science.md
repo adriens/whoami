@@ -8,7 +8,7 @@ tags:
 - duckdb
 - open-data
 - python
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
 **Niveau : Avancé**

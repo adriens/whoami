@@ -1,14 +1,15 @@
 ---
 type: Tag
 title: frugal
-description: 10 entrées taguées « frugal »
+description: 11 entrées taguées « frugal »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 10 entrées du profil.
+Concept transversal reliant 11 entrées du profil.
 
+- [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Speaker — geol @ Station N (Commissions Data & IA + Cybersécurité)](../awards/speaker-geol-station-n-commissions-data-ia-cybersecurite.md) — *Award*
 - [Alone With a Stranger — biais de nationalité des LLM open-weight](../projects/alone-with-a-stranger-biais-de-nationalite-des-llm-open-weight.md) — *Project*
 - [BP connectée — Monitoring rack boîtes postales OPT-NC](../projects/bp-connectee-monitoring-rack-boites-postales-opt-nc.md) — *Project*

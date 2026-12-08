@@ -4,7 +4,7 @@ title: maintainer
 description: 10 entrées taguées « maintainer »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
 Concept transversal reliant 10 entrées du profil.

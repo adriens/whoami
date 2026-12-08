@@ -1,8 +1,8 @@
 ---
 type: Award
 title: 'Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie'
-description: Speaker invité de la première session de la communauté Open Data NC (#CCIÉvénements,
-  CCI de Nouvelle-Calédonie, OOTECH Nouméa, 8 décembre 2026) — « Le HackAVP,…
+description: Speaker invité et unique talk de la soirée des ambassadeurs de l'open
+  data, première session de la communauté Open Data NC (#CCIÉvénements, CCI de Nouvelle-Cal…
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags:
 - speaker
@@ -11,14 +11,17 @@ tags:
 - civic-tech
 - ai-agents
 - hackathon
+- interoperability
+- lean
+- frugal
 - data
 - pacifique
 - nouvelle-caledonie
 timestamp: '2026-12-08'
 ---
 
-Speaker invité de la première session de la communauté Open Data NC (#CCIÉvénements, CCI de Nouvelle-Calédonie, OOTECH Nouméa, 8 décembre 2026) — « Le HackAVP, de l'idée au projet » : comment l'ouverture des données publiques des avis de vacance de poste de l'OPT-NC (API, serveur MCP, dataset Hugging Face, flux RSS), associée à l'IA, a donné naissance à un projet concret — du hackathon co-organisé avec la Station N et OPEN NC jusqu'à la remise des prix au salon Tech&Co. Public : entrepreneurs, porteurs de projets et membres de la communauté open data calédonienne, suivi d'un temps de networking.
+Speaker invité et unique talk de la soirée des ambassadeurs de l'open data, première session de la communauté Open Data NC (#CCIÉvénements, CCI de Nouvelle-Calédonie, OOTECH Nouméa, 8 décembre 2026) — « Open Data | Interopérabilité | Innovation : la frugalité au service de la performance », retour d'expérience #HackAVP (« de l'idée au projet »). Support de 15 slides : l'open innovation et les six enjeux de l'open data (briser les silos, accélérer l'innovation, justice sociale, transparence de l'action publique, qualité des données via référentiels partagés, performance des processus) ; les constats et verbatims managers/candidats sur la consultation des avis de vacance de poste (AVP) de l'OPT-NC ; une vision Lean et frugale (déployable en quelques jours, coût d'exploitation lié à la seule activité des AVP) ; le pipeline « du PDF brut à la donnée structurée » (schémas standards de l'industrie produits par LLM, dataset Hugging Face, site responsive + flux RSS, API et serveur MCP publics, puis le hackathon comme révélateur d'opportunités) ; les bénéfices internes (apprentissage des référentiels ESCO/ROME, constellation des compétences ESCO des AVP, pistes d'amélioration des données) ; une boucle Kaizen d'amélioration continue processus/data ; démo live sur mobile avec assistants IA (Claude, ChatGPT, Gemini, NotebookLM) et ouverture sur la mise à l'échelle calédonienne (avps.nc). Public : entrepreneurs, porteurs de projets et ambassadeurs de la communauté open data calédonienne, suivi d'un temps de networking ; très bons retours de la salle, vidéo de la session en cours de production par la CCI.
 
 *Décerné par : CCI Nouvelle-Calédonie — Communauté Open Data NC*
 
-**Tags :** [ai-agents](../tags/ai-agents.md), [civic-tech](../tags/civic-tech.md), [data](../tags/data.md), [devrel](../tags/devrel.md), [hackathon](../tags/hackathon.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-data](../tags/open-data.md), [pacifique](../tags/pacifique.md), [speaker](../tags/speaker.md)
+**Tags :** [ai-agents](../tags/ai-agents.md), [civic-tech](../tags/civic-tech.md), [data](../tags/data.md), [devrel](../tags/devrel.md), [frugal](../tags/frugal.md), [hackathon](../tags/hackathon.md), [interoperability](../tags/interoperability.md), [lean](../tags/lean.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-data](../tags/open-data.md), [pacifique](../tags/pacifique.md), [speaker](../tags/speaker.md)

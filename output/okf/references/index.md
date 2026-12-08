@@ -4,7 +4,7 @@ title: References
 description: Index de la section references
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
 36 entrées.

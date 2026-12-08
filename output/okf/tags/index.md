@@ -4,7 +4,7 @@ title: Tags
 description: Graphe de concepts (x-tags)
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
 125 concepts transversaux (graphe de connaissances).
@@ -14,9 +14,9 @@ timestamp: '2026-12-07'
 - [nouvelle-caledonie](nouvelle-caledonie.md) — 43 entrées
 - [pacifique](pacifique.md) — 39 entrées
 - [international](international.md) — 29 entrées
+- [interoperability](interoperability.md) — 27 entrées
 - [transmission](transmission.md) — 27 entrées
 - [civic-tech](civic-tech.md) — 26 entrées
-- [interoperability](interoperability.md) — 26 entrées
 - [mentorat](mentorat.md) — 24 entrées
 - [pedagogy](pedagogy.md) — 24 entrées
 - [ai-agents](ai-agents.md) — 23 entrées
@@ -35,12 +35,12 @@ timestamp: '2026-12-07'
 - [python](python.md) — 13 entrées
 - [speaker](speaker.md) — 13 entrées
 - [student-recommendation](student-recommendation.md) — 12 entrées
+- [frugal](frugal.md) — 11 entrées
 - [lasting-impact](lasting-impact.md) — 11 entrées
 - [neo4j](neo4j.md) — 11 entrées
 - [saga](saga.md) — 11 entrées
 - [tech-enthusiasm](tech-enthusiasm.md) — 11 entrées
 - [duckdb](duckdb.md) — 10 entrées
-- [frugal](frugal.md) — 10 entrées
 - [maintainer](maintainer.md) — 10 entrées
 - [technical-expertise](technical-expertise.md) — 10 entrées
 - [go](go.md) — 9 entrées
@@ -60,6 +60,7 @@ timestamp: '2026-12-07'
 - [direct-report-recommendation](direct-report-recommendation.md) — 6 entrées
 - [hackathon](hackathon.md) — 6 entrées
 - [huggingface](huggingface.md) — 6 entrées
+- [lean](lean.md) — 6 entrées
 - [mcp](mcp.md) — 6 entrées
 - [team-culture](team-culture.md) — 6 entrées
 - [team-lead](team-lead.md) — 6 entrées
@@ -68,7 +69,6 @@ timestamp: '2026-12-07'
 - [cross-company](cross-company.md) — 5 entrées
 - [force-de-proposition](force-de-proposition.md) — 5 entrées
 - [geol](geol.md) — 5 entrées
-- [lean](lean.md) — 5 entrées
 - [packaging](packaging.md) — 5 entrées
 - [schemacrawler](schemacrawler.md) — 5 entrées
 - [architecture-logicielle](architecture-logicielle.md) — 4 entrées

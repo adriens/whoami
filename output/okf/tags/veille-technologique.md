@@ -4,7 +4,7 @@ title: veille-technologique
 description: 3 entrées taguées « veille-technologique »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
 Concept transversal reliant 3 entrées du profil.

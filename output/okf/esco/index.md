@@ -4,7 +4,7 @@ title: ESCO
 description: Concepts du référentiel européen ESCO
 resource: https://esco.ec.europa.eu/
 tags: []
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
 263 concepts ESCO rattachés au profil (retrieved 2026-12-05).

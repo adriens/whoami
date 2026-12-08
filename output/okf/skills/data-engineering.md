@@ -7,7 +7,7 @@ resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.js
 tags:
 - elk-stack
 - kibana
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
 **Niveau : Avancé**

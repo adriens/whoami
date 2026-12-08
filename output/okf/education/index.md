@@ -4,7 +4,7 @@ title: Education
 description: Index de la section education
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
-timestamp: '2026-12-07'
+timestamp: '2026-12-09'
 ---
 
 6 entrées.
