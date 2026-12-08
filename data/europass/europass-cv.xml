@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Candidate xmlns="http://www.europass.eu/1.0" xmlns:eures="http://www.europass_eures.eu/1.0" xmlns:hr="http://www.hr-xml.org/3" xmlns:oa="http://www.openapplications.org/oagis/9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.europass.eu/1.0 Candidate.xsd">
-  <hr:DocumentID schemeID="whoami-v1.48.7" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
+  <hr:DocumentID schemeID="whoami-v1.48.8" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
   <CandidateSupplier>
-    <hr:PartyID schemeID="whoami-v1.48.7" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
+    <hr:PartyID schemeID="whoami-v1.48.8" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
     <hr:PartyName>Owner</hr:PartyName>
     <PersonContact>
       <PersonName>
@@ -1093,6 +1093,10 @@
         </PersonCompetency>
         <PersonCompetency>
           <hr:TaxonomyID>Digital_Skill</hr:TaxonomyID>
+          <hr:CompetencyName>Ambassadeur open data auprès du tissu économique calédonien (CCI NC, a ouvert la série Open Data NC</hr:CompetencyName>
+        </PersonCompetency>
+        <PersonCompetency>
+          <hr:TaxonomyID>Digital_Skill</hr:TaxonomyID>
           <hr:CompetencyName>Évaluation de l'écosystème open data NC sur un cadre international (Global Data Barometer 2021, CPS</hr:CompetencyName>
         </PersonCompetency>
       </SkillsGroup>
@@ -1293,14 +1297,14 @@
       <Title>Compétences transversales</Title>
       <Other>
         <Title>Developer Relations &amp; Communication (Expert)</Title>
-        <Description>&lt;p&gt;Talks internationaux, YouTube, Dev.to, Documentation, Vulgarisation, Storytelling, Data Storytelling, Community building, Marketing $0, Mux, Détournements vidéo tech, Tech advocacy interne, Pitching interne, Évangélisation par la pratique, Co-organisation de hackathons (#HackAVP, OPT-NC × Station N × OPEN NC), Démos live &amp;amp; unboxings de releases, Constitution et animation d&amp;#x27;un jury de hackathon (#HackAVP : 6 jurés + 4 modèles IA, grille /100, gestion des conflits d&amp;#x27;intérêt, vote du prix du jury)&lt;/p&gt;</Description>
+        <Description>&lt;p&gt;Talks internationaux, Talks institutionnels en Nouvelle-Calédonie (CCI NC, Station N, PMI, Tech&amp;amp;Co), YouTube, Dev.to, Documentation, Vulgarisation, Storytelling, Data Storytelling, Community building, Marketing $0, Mux, Détournements vidéo tech, Tech advocacy interne, Pitching interne, Évangélisation par la pratique, Co-organisation de hackathons (#HackAVP, OPT-NC × Station N × OPEN NC), Démos live &amp;amp; unboxings de releases, Constitution et animation d&amp;#x27;un jury de hackathon (#HackAVP : 6 jurés + 4 modèles IA, grille /100, gestion des conflits d&amp;#x27;intérêt, vote du prix du jury)&lt;/p&gt;</Description>
       </Other>
     </Others>
     <Others>
       <Title>Compétences transversales</Title>
       <Other>
         <Title>Management &amp; Leadership (Expert)</Title>
-        <Description>&lt;p&gt;Management d&amp;#x27;équipe, Management par la confiance, l&amp;#x27;autonomie et les objectifs clairs, Why-first (Sinek) en réflexe d&amp;#x27;équipe — arbitrer où mettre l&amp;#x27;effort, questionner les évidences avant d&amp;#x27;engager, Scrum, Product Owner, Gestion de projet, Jira, LEAN, 5S, Management visuel, Management libéré, Intelligence collective au centre du processus — faire progresser l&amp;#x27;équipe collectivement (Lean &amp;amp; Learn, J. Chaize), Running Lean, Innovation frugale, Open Innovation, Design thinking, Lean UX, Design Sprint, Team Topologies, Transparence radicale, Culture de feedback, Intérim de direction, Recrutement — détection de talent sur dossier, Pilotage de prestataires (BI, cloud, intégration SI), Management full-remote async (GitHub issues uniquement), Serious games et rétrospectives créatives, Transition &amp;amp; onboarding entrant, Facilitation UX &amp;amp; conduite de l&amp;#x27;innovation (Visonneau) — outil de pitch et d&amp;#x27;alignement d&amp;#x27;équipe&lt;/p&gt;</Description>
+        <Description>&lt;p&gt;Management d&amp;#x27;équipe, Management par la confiance, l&amp;#x27;autonomie et les objectifs clairs, Why-first (Sinek) en réflexe d&amp;#x27;équipe — arbitrer où mettre l&amp;#x27;effort, questionner les évidences avant d&amp;#x27;engager, Scrum, Product Owner, Gestion de projet, Jira, LEAN, 5S, Management visuel, Kaizen appliqué à la donnée — boucle publier → analyser → feedback humain et machine → changer les pratiques (#HackAVP), Management libéré, Intelligence collective au centre du processus — faire progresser l&amp;#x27;équipe collectivement (Lean &amp;amp; Learn, J. Chaize), Running Lean, Innovation frugale, Open Innovation, Design thinking, Lean UX, Design Sprint, Team Topologies, Transparence radicale, Culture de feedback, Intérim de direction, Recrutement — détection de talent sur dossier, Pilotage de prestataires (BI, cloud, intégration SI), Management full-remote async (GitHub issues uniquement), Serious games et rétrospectives créatives, Transition &amp;amp; onboarding entrant, Facilitation UX &amp;amp; conduite de l&amp;#x27;innovation (Visonneau) — outil de pitch et d&amp;#x27;alignement d&amp;#x27;équipe&lt;/p&gt;</Description>
       </Other>
     </Others>
     <Others>
