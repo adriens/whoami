@@ -594,11 +594,14 @@
         "civic-tech",
         "ai-agents",
         "hackathon",
+        "interoperability",
+        "lean",
+        "frugal",
         "data",
         "pacifique",
         "nouvelle-caledonie"
       ],
-      "summary": "Speaker invité de la première session de la communauté Open Data NC (#CCIÉvénements, CCI de Nouvelle-Calédonie, OOTECH Nouméa, 8 décembre 2026) — « Le HackAVP, de l'idée au projet » : comment l'ouverture des données publiques des avis de vacance de poste de l'OPT-NC (API, serveur MCP, dataset Hugging Face, flux RSS), associée à l'IA, a donné naissance à un projet concret — du hackathon co-organisé avec la Station N et OPEN NC jusqu'à la remise des prix au salon Tech&Co. Public : entrepreneurs, porteurs de projets et membres de la communauté open data calédonienne, suivi d'un temps de networking."
+      "summary": "Speaker invité et unique talk de la soirée des ambassadeurs de l'open data, première session de la communauté Open Data NC (#CCIÉvénements, CCI de Nouvelle-Calédonie, OOTECH Nouméa, 8 décembre 2026) — « Open Data | Interopérabilité | Innovation : la frugalité au service de la performance », retour d'expérience #HackAVP (« de l'idée au projet »). Support de 15 slides : l'open innovation et les six enjeux de l'open data (briser les silos, accélérer l'innovation, justice sociale, transparence de l'action publique, qualité des données via référentiels partagés, performance des processus) ; les constats et verbatims managers/candidats sur la consultation des avis de vacance de poste (AVP) de l'OPT-NC ; une vision Lean et frugale (déployable en quelques jours, coût d'exploitation lié à la seule activité des AVP) ; le pipeline « du PDF brut à la donnée structurée » (schémas standards de l'industrie produits par LLM, dataset Hugging Face, site responsive + flux RSS, API et serveur MCP publics, puis le hackathon comme révélateur d'opportunités) ; les bénéfices internes (apprentissage des référentiels ESCO/ROME, constellation des compétences ESCO des AVP, pistes d'amélioration des données) ; une boucle Kaizen d'amélioration continue processus/data ; démo live sur mobile avec assistants IA (Claude, ChatGPT, Gemini, NotebookLM) et ouverture sur la mise à l'échelle calédonienne (avps.nc). Public : entrepreneurs, porteurs de projets et ambassadeurs de la communauté open data calédonienne, suivi d'un temps de networking ; très bons retours de la salle, vidéo de la session en cours de production par la CCI."
     },
     {
       "title": "Extension officielle DuckDB Community — apt",
@@ -5791,7 +5794,7 @@
         "Article + démo #HackAVP « J'ai mappé les offres d'emploi public de l'OPT-NC avec le référentiel ESCO » (18/10/2026) : 2ème soumission personnelle sur la track SaaS, 100 % Kaggle — rappel par embeddings (multilingual-e5-large, ~12 métiers et ~12 compétences ESCO candidats par AVP) puis validation LLM-as-a-judge (Qwen3-32B-AWQ via vLLM, mode raisonnement, traces conservées pour expliquer chaque lien), sur un dataset ESCO v1.2.1 préparé en amont ; analyses : compétences ESCO les plus demandées, profil par direction (postal transversal vs SI compétences dures), drill-down ISCO, exigences sans équivalent ESCO — https://dev.to/adriens/jai-mappe-les-offres-demploi-public-de-lopt-nc-avec-le-referentiel-esco-a-laide-dembeddings-5765 — démo https://youtu.be/cKV_tJ6qdSo — notebook https://www.kaggle.com/code/adriensales/avp-opt-nc-esco-qwen/notebook",
         "Évaluation des 11 soumissions #HackAVP outillée en données (23→26/10/2026) : jury de 6 membres humains constitué et animé + 4 modèles Claude (Opus, Sonnet, Haiku, Fable) notant sur la même grille /100 à 22 critères, conflit d'intérêt déclaré (l'organisateur ne note pas ses propres soumissions), classement par piste via Borda et accord inter-évaluateurs sous DuckDB, mesure de la part de texte généré par IA (Pangram, ZeroGPT, textes témoins), vote du prix du jury à la majorité absolue, rapport Quarto (R/ggplot2) — guide d'évaluation remis aux jurés en amont (21/10/2026 : 11 soumissions, grille /100, calendrier du jury) — https://dev.to/adriens/hackavp-guide-devaluation-pour-les-membres-du-jury-12i0 — https://github.com/adriens/eval-hackavp",
         "Cérémonie de remise des prix « Concours OPT & #HackAVP » au salon Tech&Co (05/11/2026, salle James Cook, en présence de la présidence et de la direction générale de l'OPT) : présentation du #HackAVP sur scène, discours de représentation de l'IAE-UNC par une étudiante du Master MIAGE, puis annonce des lauréats — https://technco.nc/programme/ — elevator pitch #HackAVP sur scène (70 s) : https://youtu.be/0pNXg8M0X00",
-        "Session #1 de la communauté Open Data NC à la CCI de Nouvelle-Calédonie (08/12/2026, OOTECH Nouméa) — speaker invité, « Le HackAVP, de l'idée au projet » : retour d'expérience sur l'exploitation des données publiques ouvertes de l'OPT-NC associée à l'IA, présenté au tissu économique calédonien comme exemple reproductible"
+        "Soirée des ambassadeurs de l'open data — Session #1 de la communauté Open Data NC à la CCI de Nouvelle-Calédonie (08/12/2026, OOTECH Nouméa) — speaker invité, seul talk de la soirée, « Open Data | Interopérabilité | Innovation : la frugalité au service de la performance » : retour d'expérience #HackAVP du PDF brut à la donnée structurée (dataset, RSS, API, MCP), boucle Kaizen processus/data et démo live sur mobile avec assistants IA, présenté au tissu économique calédonien comme exemple reproductible — très bons retours, vidéo CCI à venir"
       ],
       "url": "https://huggingface.co/opt-nc"
     },
@@ -6386,8 +6389,8 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.48.5",
-    "lastModified": "2026-12-07",
+    "version": "v1.48.6",
+    "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
   }
