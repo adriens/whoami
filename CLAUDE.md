@@ -9,6 +9,7 @@ Site portfolio Astro déployé sur GitHub Pages : https://adriens.github.io/whoa
 - **bun** — gestion des dépendances JS (`package.json` + `bun.lock`)
 - **task** (go-task) — interface unifiée pour toutes les tâches (`Taskfile.yml`)
 - **Astro 7.x** — site portfolio statique dans `site/`, déployé via GitHub Actions sur GitHub Pages
+- **Node ≥ 22.23.4** — requis par Astro 7.4.14+ (`bun run build` exécute Astro avec Node). Utiliser le Node de Homebrew (`brew install node`, prioritaire dans le PATH), **jamais `/usr/bin/node`** (paquet distro périmé, même piège que `yt-dlp`). Ne pas contourner avec `bun --bun` : la CI build avec Node, garder la parité local/CI
 
 ## Fichiers clés
 
