@@ -46,11 +46,11 @@ timestamp: '2026-12-09'
 - [go](go.md) — 9 entrées
 - [knowledge-graph](knowledge-graph.md) — 9 entrées
 - [management](management.md) — 9 entrées
+- [recognition](recognition.md) — 9 entrées
 - [curiosite](curiosite.md) — 8 entrées
 - [disponibilite](disponibilite.md) — 8 entrées
 - [iot](iot.md) — 8 entrées
 - [leadership](leadership.md) — 8 entrées
-- [recognition](recognition.md) — 8 entrées
 - [scraping](scraping.md) — 8 entrées
 - [technical-excellence](technical-excellence.md) — 8 entrées
 - [mentor](mentor.md) — 7 entrées

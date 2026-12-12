@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: recognition
-description: 8 entrées taguées « recognition »
+description: 9 entrées taguées « recognition »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 8 entrées du profil.
+Concept transversal reliant 9 entrées du profil.
 
 - [Admissible au CAPES externe de Mathématiques](../awards/admissible-au-capes-externe-de-mathematiques.md) — *Award*
 - [Arctic Code Vault Contributor — GitHub](../awards/arctic-code-vault-contributor-github.md) — *Award*
@@ -15,5 +15,6 @@ Concept transversal reliant 8 entrées du profil.
 - [Extension officielle DuckDB Community — brew](../awards/extension-officielle-duckdb-community-brew.md) — *Award*
 - [Hacktoberfest Maintainer Spotlight — geol](../awards/hacktoberfest-maintainer-spotlight-geol.md) — *Award*
 - [Notebooks Expert — Kaggle](../awards/notebooks-expert-kaggle.md) — *Award*
+- [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Product Owner](../certificates/product-owner.md) — *Certificate*
 - [Scrum Master](../certificates/scrum-master.md) — *Certificate*
