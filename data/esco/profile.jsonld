@@ -7,7 +7,7 @@
   "url": "https://adriens.github.io/whoami/",
   "x-esco-retrieved": "2026-12-05",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.48.9",
+  "x-resume-version": "v1.49.0",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -92,6 +92,30 @@
         "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/occupations",
         "x-isco-code": "2310.1.42"
       }
+    },
+    {
+      "@type": "Occupation",
+      "name": "agent de développement local/agente de développement local",
+      "occupationalCategory": {
+        "@type": "DefinedTerm",
+        "@id": "http://data.europa.eu/esco/occupation/39e9fc8f-02bd-4577-b603-2dc96204ce74",
+        "termCode": "39e9fc8f-02bd-4577-b603-2dc96204ce74",
+        "name": [
+          {
+            "@language": "fr",
+            "@value": "agent de développement local/agente de développement local"
+          },
+          {
+            "@language": "en",
+            "@value": "community development officer"
+          }
+        ],
+        "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/occupations",
+        "x-isco-code": "2422.2"
+      },
+      "x-position": "Ambassadeur Open Data NC",
+      "x-organization": "CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)",
+      "x-volunteer": true
     },
     {
       "@type": "Occupation",
