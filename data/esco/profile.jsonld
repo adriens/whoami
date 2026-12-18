@@ -7,7 +7,7 @@
   "url": "https://adriens.github.io/whoami/",
   "x-esco-retrieved": "2026-12-05",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.49.0",
+  "x-resume-version": "v1.49.1",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -114,7 +114,7 @@
         "x-isco-code": "2422.2"
       },
       "x-position": "Ambassadeur Open Data NC",
-      "x-organization": "CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)",
+      "x-organization": "Communauté Open Data de Nouvelle-Calédonie (à l'initiative de la CCI NC, accueillie chez OoTECH)",
       "x-volunteer": true
     },
     {
