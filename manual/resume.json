@@ -325,6 +325,36 @@
   ],
   "volunteer": [
     {
+      "organization": "CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)",
+      "position": "Ambassadeur Open Data NC",
+      "x-tags": [
+        "open-data",
+        "civic-tech",
+        "devrel",
+        "speaker",
+        "data",
+        "nouvelle-caledonie",
+        "pacifique",
+        "recognition"
+      ],
+      "url": "https://fr.linkedin.com/posts/ootech-nc_opendata-ootech-coworking-activity-7539104627472936960-ICl8",
+      "startDate": "2026-11",
+      "summary": "Ambassadeur officiel du groupe Open Data de la CCI de Nouvelle-Calédonie, communauté dont les sessions se tiennent chez OoTECH Nouméa : le groupe recrute ses ambassadeurs parmi les développeurs, entreprises et curieux de la data pour « libérer le pouvoir des données » et, avec l'IA, en tirer de la valeur concrète (lien : post OoTECH NC présentant la démarche et l'appel à ambassadeurs). Rôle : promouvoir l'ouverture et la réutilisation des données publiques auprès du tissu économique calédonien (acteurs publics, entreprises, freelances, TPE, chercheurs, réutilisateurs), en montrant par l'exemple qu'on peut démarrer petit avec un premier jeu de données.",
+      "highlights": [
+        "A inauguré la série Open Data NC (Session #1, 08/12/2026, OoTECH Nouméa) avec le seul talk de la soirée : le #HackAVP comme premier cas concret open data × IA",
+        "Atelier des ambassadeurs : priorisation de la « Wishlist Open Data » calédonienne",
+        "Session saluée par une communication conjointe CCI NC / data.gouv.nc (« illustration concrète » du croisement données publiques ouvertes × IA)",
+        "Interview vidéo OoTECH NC (18/12/2026) : « Le secret, c'est de s'y mettre » — https://youtu.be/kPoqy34Kgzc"
+      ],
+      "x-esco-occupations": [
+        {
+          "uri": "http://data.europa.eu/esco/occupation/39e9fc8f-02bd-4577-b603-2dc96204ce74",
+          "label": "agent de développement local/agente de développement local",
+          "code": "2422.2"
+        }
+      ]
+    },
+    {
       "organization": "endoflife.date — Projet open source communautaire",
       "position": "Contributeur de données",
       "x-tags": [
@@ -2116,7 +2146,7 @@
         "Référentiel métiers & compétences OPT-NC en open data (DuckDB, SQLite, Hugging Face)",
         "Alignement de corpus sur référentiels (ESCO, ROME, ISCO)",
         "Civic tech & open data citoyenne NC (odata-ncl, réutilisations data.gouv.nc, SDKs ouverts sur des services publics locaux : ColisNC, edb-noumea, domaine.nc)",
-        "Ambassadeur open data auprès du tissu économique calédonien (CCI NC, a ouvert la série Open Data NC)",
+        "Ambassadeur de la communauté Open Data NC (CCI NC × OoTECH, a ouvert la série Open Data NC)",
         "Évaluation de l'écosystème open data NC sur un cadre international (Global Data Barometer 2021, CPS — analyse documentaire)"
       ],
       "x-esco": [
@@ -2220,7 +2250,7 @@
             "Open Data",
             "Civic tech & open data citoyenne NC (odata-ncl, réutilisations data.gouv.nc, SDKs ouverts sur des services publics locaux : ColisNC, edb-noumea, domaine.nc)",
             "Évaluation de l'écosystème open data NC sur un cadre international (Global Data Barometer 2021, CPS — analyse documentaire)",
-            "Ambassadeur open data auprès du tissu économique calédonien (CCI NC, a ouvert la série Open Data NC)"
+            "Ambassadeur de la communauté Open Data NC (CCI NC × OoTECH, a ouvert la série Open Data NC)"
           ]
         },
         {
@@ -6401,7 +6431,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.48.11",
+    "version": "v1.49.0",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
