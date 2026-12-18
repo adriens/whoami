@@ -18,4 +18,4 @@ Concept transversal reliant 10 entrées du profil.
 - [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Product Owner](../certificates/product-owner.md) — *Certificate*
 - [Scrum Master](../certificates/scrum-master.md) — *Certificate*
-- [Ambassadeur Open Data NC @ CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)](../volunteer/cci-nouvelle-caledonie-communaute-open-data-nc-sessions-chez-ootech-noumea-ambassadeur-open-data-nc.md) — *Volunteer*
+- [Ambassadeur Open Data NC @ Communauté Open Data de Nouvelle-Calédonie (à l'initiative de la CCI NC, accueillie chez OoTECH)](../volunteer/communaute-open-data-de-nouvelle-caledonie-a-l-initiative-de-la-cci-nc-accueillie-chez-ootech-ambassadeur-open-data-nc.md) — *Volunteer*

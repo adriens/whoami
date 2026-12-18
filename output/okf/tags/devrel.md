@@ -29,6 +29,6 @@ Concept transversal reliant 23 entrées du profil.
 - [Jean Paul OLIVE](../references/jean-paul-olive.md) — *Reference*
 - [Julie Besson](../references/julie-besson.md) — *Reference*
 - [Yolande Poirier](../references/yolande-poirier.md) — *Reference*
-- [Ambassadeur Open Data NC @ CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)](../volunteer/cci-nouvelle-caledonie-communaute-open-data-nc-sessions-chez-ootech-noumea-ambassadeur-open-data-nc.md) — *Volunteer*
+- [Ambassadeur Open Data NC @ Communauté Open Data de Nouvelle-Calédonie (à l'initiative de la CCI NC, accueillie chez OoTECH)](../volunteer/communaute-open-data-de-nouvelle-caledonie-a-l-initiative-de-la-cci-nc-accueillie-chez-ootech-ambassadeur-open-data-nc.md) — *Volunteer*
 - [Membre actif — Conférencier @ Station N — Commission Data & IA](../volunteer/station-n-commission-data-ia-membre-actif-conferencier.md) — *Volunteer*
 - [Chef de Section GLIA — Génie Logiciel Inter-Applicatif @ OPT-NC (Office des Postes et Télécommunications de Nouvelle-Calédonie)](../work/opt-nc-office-des-postes-et-telecommunications-de-nouvelle-caledonie-chef-de-section-glia-genie-logiciel-inter-applicatif.md) — *Work Experience*
