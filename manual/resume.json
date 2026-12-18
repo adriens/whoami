@@ -335,11 +335,12 @@
         "data",
         "nouvelle-caledonie",
         "pacifique",
-        "recognition"
+        "recognition",
+        "ai-agents"
       ],
-      "url": "https://fr.linkedin.com/posts/ootech-nc_opendata-ootech-coworking-activity-7539104627472936960-ICl8",
+      "url": "https://www.linkedin.com/posts/datagouvnc_opendata-nouvellecaledonie-datagouvnc-activity-7536945207544692736-u49A",
       "startDate": "2026-11",
-      "summary": "Ambassadeur officiel du groupe Open Data de la CCI de Nouvelle-Calédonie, communauté dont les sessions se tiennent chez OoTECH Nouméa : le groupe recrute ses ambassadeurs parmi les développeurs, entreprises et curieux de la data pour « libérer le pouvoir des données » et, avec l'IA, en tirer de la valeur concrète (lien : post OoTECH NC présentant la démarche et l'appel à ambassadeurs). Rôle : promouvoir l'ouverture et la réutilisation des données publiques auprès du tissu économique calédonien (acteurs publics, entreprises, freelances, TPE, chercheurs, réutilisateurs), en montrant par l'exemple qu'on peut démarrer petit avec un premier jeu de données.",
+      "summary": "Ambassadeur officiel du groupe Open Data de la CCI de Nouvelle-Calédonie, communauté dont les sessions se tiennent chez OoTECH Nouméa : le groupe recrute ses ambassadeurs parmi les développeurs, entreprises et curieux de la data pour « libérer le pouvoir des données » et, avec l'IA, en tirer de la valeur concrète (post OoTECH NC présentant la démarche et l'appel à ambassadeurs : https://fr.linkedin.com/posts/ootech-nc_opendata-ootech-coworking-activity-7539104627472936960-ICl8). Rôle : promouvoir l'ouverture et la réutilisation des données publiques auprès du tissu économique calédonien (acteurs publics, entreprises, freelances, TPE, chercheurs, réutilisateurs), en montrant par l'exemple qu'on peut démarrer petit avec un premier jeu de données.",
       "highlights": [
         "A inauguré la série Open Data NC (Session #1, 08/12/2026, OoTECH Nouméa) avec le seul talk de la soirée : le #HackAVP comme premier cas concret open data × IA",
         "Atelier des Ambassadeurs Open Data NC (Session #1, 08/12/2026) : à partir des enseignements de l'enquête Open Data, priorisation de la « Wishlist Open Data » — quels jeux de données ouvrir en priorité sur data.gouv.nc, pour quels usages — et structuration d'un suivi transparent des demandes, demain ouvert au grand public (source : data.gouv.nc, https://www.linkedin.com/posts/datagouvnc_opendata-nouvellecaledonie-datagouvnc-activity-7536945207544692736-u49A)",
@@ -6431,7 +6432,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.49.1",
+    "version": "v1.49.2",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
