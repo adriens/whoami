@@ -28,9 +28,9 @@ Architecte et urbaniste des SI au croisement des maths (DEA INRIA Sophia Antipol
 - [Publications](publications/index.md) — 8 entrées
 - [References](references/index.md) — 36 entrées
 - [Skills](skills/index.md) — 18 entrées
-- [Volunteer](volunteer/index.md) — 5 entrées
+- [Volunteer](volunteer/index.md) — 6 entrées
 - [Work](work/index.md) — 5 entrées
 
 - [Tags](tags/index.md) — 125 concepts (graphe)
-- [ESCO](esco/index.md) — 263 concepts du référentiel européen
+- [ESCO](esco/index.md) — 264 concepts du référentiel européen
 - [DigComp](digcomp/index.md) — 20/21 compétences numériques européennes

@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: pacifique
-description: 39 entrées taguées « pacifique »
+description: 40 entrées taguées « pacifique »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 39 entrées du profil.
+Concept transversal reliant 40 entrées du profil.
 
 - [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Speaker — PMI Horizons Nouméa (Project Management Institute)](../awards/speaker-pmi-horizons-noumea-project-management-institute.md) — *Award*
@@ -41,6 +41,7 @@ Concept transversal reliant 39 entrées du profil.
 - [Open Data OPT-NC sur Kaggle et Hugging Face](../publications/open-data-opt-nc-sur-kaggle-et-hugging-face.md) — *Publication*
 - [Paroles d'agent — Adrien SALES (OPT-NC)](../publications/paroles-d-agent-adrien-sales-opt-nc.md) — *Publication*
 - [José GOUE](../references/jose-goue.md) — *Reference*
+- [Ambassadeur Open Data NC @ CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)](../volunteer/cci-nouvelle-caledonie-communaute-open-data-nc-sessions-chez-ootech-noumea-ambassadeur-open-data-nc.md) — *Volunteer*
 - [Contributeur civic data — Réutilisations open data @ data.gouv.nc — Portail open data officiel de Nouvelle-Calédonie](../volunteer/data-gouv-nc-portail-open-data-officiel-de-nouvelle-caledonie-contributeur-civic-data-reutilisations-open-data.md) — *Volunteer*
 - [Enseignant vacataire — Module Interopérabilité des SI @ Université de Nouvelle-Calédonie — Master MIAGE (IAE)](../volunteer/universite-de-nouvelle-caledonie-master-miage-iae-enseignant-vacataire-module-interoperabilite-des-si.md) — *Volunteer*
 - [Membre actif — Analyse documentaire pour la Nouvelle-Calédonie @ Global Data Barometer — 1ère édition (via la Communauté du Pacifique, CPS)](../volunteer/global-data-barometer-1ere-edition-via-la-communaute-du-pacifique-cps-membre-actif-analyse-documentaire-pour-la-nouvelle-caledonie.md) — *Volunteer*

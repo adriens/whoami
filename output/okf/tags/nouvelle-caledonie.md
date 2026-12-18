@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: nouvelle-caledonie
-description: 43 entrées taguées « nouvelle-caledonie »
+description: 44 entrées taguées « nouvelle-caledonie »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 43 entrées du profil.
+Concept transversal reliant 44 entrées du profil.
 
 - [Speaker — NODES 2024 (Conférence internationale Neo4j)](../awards/speaker-nodes-2024-conference-internationale-neo4j.md) — *Award*
 - [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
@@ -45,6 +45,7 @@ Concept transversal reliant 43 entrées du profil.
 - [Ludwig MARTIN](../references/ludwig-martin.md) — *Reference*
 - [Stéphanie BOUVET](../references/stephanie-bouvet.md) — *Reference*
 - [Yolande Poirier](../references/yolande-poirier.md) — *Reference*
+- [Ambassadeur Open Data NC @ CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)](../volunteer/cci-nouvelle-caledonie-communaute-open-data-nc-sessions-chez-ootech-noumea-ambassadeur-open-data-nc.md) — *Volunteer*
 - [Contributeur civic data — Réutilisations open data @ data.gouv.nc — Portail open data officiel de Nouvelle-Calédonie](../volunteer/data-gouv-nc-portail-open-data-officiel-de-nouvelle-caledonie-contributeur-civic-data-reutilisations-open-data.md) — *Volunteer*
 - [Enseignant vacataire — Module Interopérabilité des SI @ Université de Nouvelle-Calédonie — Master MIAGE (IAE)](../volunteer/universite-de-nouvelle-caledonie-master-miage-iae-enseignant-vacataire-module-interoperabilite-des-si.md) — *Volunteer*
 - [Membre actif — Analyse documentaire pour la Nouvelle-Calédonie @ Global Data Barometer — 1ère édition (via la Communauté du Pacifique, CPS)](../volunteer/global-data-barometer-1ere-edition-via-la-communaute-du-pacifique-cps-membre-actif-analyse-documentaire-pour-la-nouvelle-caledonie.md) — *Volunteer*

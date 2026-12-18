@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: speaker
-description: 13 entrées taguées « speaker »
+description: 14 entrées taguées « speaker »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 13 entrées du profil.
+Concept transversal reliant 14 entrées du profil.
 
 - [Speaker — Elastic Paris Meetup #58](../awards/speaker-elastic-paris-meetup-58.md) — *Award*
 - [Speaker — NODES 2022 (Conférence internationale Neo4j)](../awards/speaker-nodes-2022-conference-internationale-neo4j.md) — *Award*
@@ -21,4 +21,5 @@ Concept transversal reliant 13 entrées du profil.
 - [Knowledge Graph SI OPT-NC — Neo4j](../projects/knowledge-graph-si-opt-nc-neo4j.md) — *Project*
 - [Open Data RH OPT-NC — Expérience candidat augmentée par l'IA](../projects/open-data-rh-opt-nc-experience-candidat-augmentee-par-l-ia.md) — *Project*
 - [Yolande Poirier](../references/yolande-poirier.md) — *Reference*
+- [Ambassadeur Open Data NC @ CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)](../volunteer/cci-nouvelle-caledonie-communaute-open-data-nc-sessions-chez-ootech-noumea-ambassadeur-open-data-nc.md) — *Volunteer*
 - [Membre actif — Conférencier @ Station N — Commission Data & IA](../volunteer/station-n-commission-data-ia-membre-actif-conferencier.md) — *Volunteer*

@@ -7,11 +7,12 @@ tags: []
 timestamp: '2026-12-09'
 ---
 
-263 concepts ESCO rattachés au profil (retrieved 2026-12-05).
+264 concepts ESCO rattachés au profil (retrieved 2026-12-05).
 
 ## Métiers
 
 - [administrateur de base de données](administrateur-de-base-de-donnees.md) — 1 entrées
+- [agent de développement local](agent-de-developpement-local.md) — 1 entrées
 - [analyste de données](analyste-de-donnees.md) — 1 entrées
 - [architecte d’entreprise](architecte-dentreprise.md) — 1 entrées
 - [chargé de cours](charge-de-cours.md) — 2 entrées

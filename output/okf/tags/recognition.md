@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: recognition
-description: 9 entrées taguées « recognition »
+description: 10 entrées taguées « recognition »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 9 entrées du profil.
+Concept transversal reliant 10 entrées du profil.
 
 - [Admissible au CAPES externe de Mathématiques](../awards/admissible-au-capes-externe-de-mathematiques.md) — *Award*
 - [Arctic Code Vault Contributor — GitHub](../awards/arctic-code-vault-contributor-github.md) — *Award*
@@ -18,3 +18,4 @@ Concept transversal reliant 9 entrées du profil.
 - [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
 - [Product Owner](../certificates/product-owner.md) — *Certificate*
 - [Scrum Master](../certificates/scrum-master.md) — *Certificate*
+- [Ambassadeur Open Data NC @ CCI Nouvelle-Calédonie — Communauté Open Data NC (sessions chez OoTECH Nouméa)](../volunteer/cci-nouvelle-caledonie-communaute-open-data-nc-sessions-chez-ootech-noumea-ambassadeur-open-data-nc.md) — *Volunteer*
