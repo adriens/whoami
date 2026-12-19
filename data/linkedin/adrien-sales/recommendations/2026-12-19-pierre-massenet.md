@@ -6,6 +6,7 @@ relationship: "Collègue — même équipe (Communauté Open Data de Nouvelle-Ca
 date: 2026-12-19
 lang: fr
 source: LinkedIn
+profile_url: https://www.linkedin.com/in/pierre-massenet/
 tags: [peer-recognition, open-data, civic-tech, community-contribution, transmission, tech-enthusiasm, pleasure-to-work-with, endorsement-court, nouvelle-caledonie]
 ---
 
