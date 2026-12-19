@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: civic-tech
-description: 27 entrées taguées « civic-tech »
+description: 28 entrées taguées « civic-tech »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 27 entrées du profil.
+Concept transversal reliant 28 entrées du profil.
 
 - [Mentor Pépite NC 2025 — équipe WAZA lauréate](../awards/mentor-pepite-nc-2025-equipe-waza-laureate.md) — *Award*
 - [Speaker — NODES 2023 (Conférence internationale Neo4j)](../awards/speaker-nodes-2023-conference-internationale-neo4j.md) — *Award*
@@ -30,6 +30,7 @@ Concept transversal reliant 27 entrées du profil.
 - [She Is Alone With a Man — biais de nationalité des LLM open-weight (Zenodo)](../publications/she-is-alone-with-a-man-biais-de-nationalite-des-llm-open-weight-zenodo.md) — *Publication*
 - [Clémentine Galin](../references/clementine-galin-2.md) — *Reference*
 - [David Kranitz](../references/david-kranitz.md) — *Reference*
+- [Pierre Massenet](../references/pierre-massenet.md) — *Reference*
 - [Stéphanie BOUVET](../references/stephanie-bouvet.md) — *Reference*
 - [Thouraya Sakis](../references/thouraya-sakis.md) — *Reference*
 - [Ambassadeur Open Data NC @ Communauté Open Data de Nouvelle-Calédonie (à l'initiative de la CCI NC, accueillie chez OoTECH)](../volunteer/communaute-open-data-de-nouvelle-caledonie-a-l-initiative-de-la-cci-nc-accueillie-chez-ootech-ambassadeur-open-data-nc.md) — *Volunteer*

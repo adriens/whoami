@@ -128,7 +128,7 @@ timestamp: '2026-12-09'
 - [faire preuve d'humour](faire-preuve-d-humour.md) — 2 entrées
 - [faire preuve de curiosité](faire-preuve-de-curiosite.md) — 1 entrées
 - [faire preuve d’empathie](faire-preuve-dempathie.md) — 13 entrées
-- [faire preuve d’enthousiasme](faire-preuve-denthousiasme.md) — 16 entrées
+- [faire preuve d’enthousiasme](faire-preuve-denthousiasme.md) — 17 entrées
 - [faire preuve d’esprit d’entreprise](faire-preuve-desprit-dentreprise.md) — 1 entrées
 - [favoriser le travail en équipe entre élèves](favoriser-le-travail-en-equipe-entre-eleves.md) — 1 entrées
 - [fournir du contenu multimédia](fournir-du-contenu-multimedia.md) — 1 entrées

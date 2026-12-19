@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: open-data
-description: 24 entrées taguées « open-data »
+description: 25 entrées taguées « open-data »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 24 entrées du profil.
+Concept transversal reliant 25 entrées du profil.
 
 - [Speaker — NODES 2023 (Conférence internationale Neo4j)](../awards/speaker-nodes-2023-conference-internationale-neo4j.md) — *Award*
 - [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
@@ -27,6 +27,7 @@ Concept transversal reliant 24 entrées du profil.
 - [She Is Alone With a Man — biais de nationalité des LLM open-weight (Zenodo)](../publications/she-is-alone-with-a-man-biais-de-nationalite-des-llm-open-weight-zenodo.md) — *Publication*
 - [Clémentine Galin](../references/clementine-galin-2.md) — *Reference*
 - [David Kranitz](../references/david-kranitz.md) — *Reference*
+- [Pierre Massenet](../references/pierre-massenet.md) — *Reference*
 - [Sabrina Vérolle](../references/sabrina-verolle.md) — *Reference*
 - [Open Data & Data Science](../skills/open-data-data-science.md) — *Skill*
 - [Ambassadeur Open Data NC @ Communauté Open Data de Nouvelle-Calédonie (à l'initiative de la CCI NC, accueillie chez OoTECH)](../volunteer/communaute-open-data-de-nouvelle-caledonie-a-l-initiative-de-la-cci-nc-accueillie-chez-ootech-ambassadeur-open-data-nc.md) — *Volunteer*

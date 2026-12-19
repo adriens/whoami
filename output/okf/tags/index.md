@@ -10,17 +10,17 @@ timestamp: '2026-12-09'
 125 concepts transversaux (graphe de connaissances).
 
 - [open-source](open-source.md) — 48 entrées
+- [nouvelle-caledonie](nouvelle-caledonie.md) — 45 entrées
 - [data](data.md) — 44 entrées
-- [nouvelle-caledonie](nouvelle-caledonie.md) — 44 entrées
 - [pacifique](pacifique.md) — 40 entrées
 - [international](international.md) — 29 entrées
-- [civic-tech](civic-tech.md) — 27 entrées
+- [civic-tech](civic-tech.md) — 28 entrées
+- [transmission](transmission.md) — 28 entrées
 - [interoperability](interoperability.md) — 27 entrées
-- [transmission](transmission.md) — 27 entrées
+- [open-data](open-data.md) — 25 entrées
 - [ai-agents](ai-agents.md) — 24 entrées
 - [api-fication](api-fication.md) — 24 entrées
 - [mentorat](mentorat.md) — 24 entrées
-- [open-data](open-data.md) — 24 entrées
 - [pedagogy](pedagogy.md) — 24 entrées
 - [devrel](devrel.md) — 23 entrées
 - [devsecops](devsecops.md) — 21 entrées
@@ -35,11 +35,11 @@ timestamp: '2026-12-09'
 - [knowledge-sharing](knowledge-sharing.md) — 13 entrées
 - [python](python.md) — 13 entrées
 - [student-recommendation](student-recommendation.md) — 12 entrées
+- [tech-enthusiasm](tech-enthusiasm.md) — 12 entrées
 - [frugal](frugal.md) — 11 entrées
 - [lasting-impact](lasting-impact.md) — 11 entrées
 - [neo4j](neo4j.md) — 11 entrées
 - [saga](saga.md) — 11 entrées
-- [tech-enthusiasm](tech-enthusiasm.md) — 11 entrées
 - [duckdb](duckdb.md) — 10 entrées
 - [maintainer](maintainer.md) — 10 entrées
 - [recognition](recognition.md) — 10 entrées
@@ -51,10 +51,10 @@ timestamp: '2026-12-09'
 - [disponibilite](disponibilite.md) — 8 entrées
 - [iot](iot.md) — 8 entrées
 - [leadership](leadership.md) — 8 entrées
+- [peer-recognition](peer-recognition.md) — 8 entrées
 - [scraping](scraping.md) — 8 entrées
 - [technical-excellence](technical-excellence.md) — 8 entrées
 - [mentor](mentor.md) — 7 entrées
-- [peer-recognition](peer-recognition.md) — 7 entrées
 - [trust-building](trust-building.md) — 7 entrées
 - [delivery-focus](delivery-focus.md) — 6 entrées
 - [direct-report-recommendation](direct-report-recommendation.md) — 6 entrées
@@ -70,20 +70,20 @@ timestamp: '2026-12-09'
 - [force-de-proposition](force-de-proposition.md) — 5 entrées
 - [geol](geol.md) — 5 entrées
 - [packaging](packaging.md) — 5 entrées
+- [pleasure-to-work-with](pleasure-to-work-with.md) — 5 entrées
 - [schemacrawler](schemacrawler.md) — 5 entrées
 - [architecture-logicielle](architecture-logicielle.md) — 4 entrées
+- [community-contribution](community-contribution.md) — 4 entrées
 - [continuous-improvement](continuous-improvement.md) — 4 entrées
 - [dynamism](dynamism.md) — 4 entrées
 - [embeddings](embeddings.md) — 4 entrées
 - [exploration-techno](exploration-techno.md) — 4 entrées
 - [mobile](mobile.md) — 4 entrées
-- [pleasure-to-work-with](pleasure-to-work-with.md) — 4 entrées
 - [pragmatisme-techno](pragmatisme-techno.md) — 4 entrées
 - [projet-tutore](projet-tutore.md) — 4 entrées
 - [solo](solo.md) — 4 entrées
 - [api-design](api-design.md) — 3 entrées
 - [autonomy](autonomy.md) — 3 entrées
-- [community-contribution](community-contribution.md) — 3 entrées
 - [data-science](data-science.md) — 3 entrées
 - [database](database.md) — 3 entrées
 - [design-thinking](design-thinking.md) — 3 entrées
@@ -99,6 +99,7 @@ timestamp: '2026-12-09'
 - [accessibility](accessibility.md) — 2 entrées
 - [code-quality](code-quality.md) — 2 entrées
 - [debian](debian.md) — 2 entrées
+- [endorsement-court](endorsement-court.md) — 2 entrées
 - [fintech](fintech.md) — 2 entrées
 - [geomatique](geomatique.md) — 2 entrées
 - [intern-recommendation](intern-recommendation.md) — 2 entrées
@@ -117,7 +118,6 @@ timestamp: '2026-12-09'
 - [broad-skills](broad-skills.md) — 1 entrées
 - [business-acumen](business-acumen.md) — 1 entrées
 - [comprehension-besoins](comprehension-besoins.md) — 1 entrées
-- [endorsement-court](endorsement-court.md) — 1 entrées
 - [high-availability](high-availability.md) — 1 entrées
 - [industrialisation](industrialisation.md) — 1 entrées
 - [interim-management](interim-management.md) — 1 entrées

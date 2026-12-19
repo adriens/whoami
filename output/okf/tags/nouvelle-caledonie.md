@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: nouvelle-caledonie
-description: 44 entrées taguées « nouvelle-caledonie »
+description: 45 entrées taguées « nouvelle-caledonie »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 44 entrées du profil.
+Concept transversal reliant 45 entrées du profil.
 
 - [Speaker — NODES 2024 (Conférence internationale Neo4j)](../awards/speaker-nodes-2024-conference-internationale-neo4j.md) — *Award*
 - [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
@@ -43,6 +43,7 @@ Concept transversal reliant 44 entrées du profil.
 - [David Kranitz](../references/david-kranitz.md) — *Reference*
 - [José GOUE](../references/jose-goue.md) — *Reference*
 - [Ludwig MARTIN](../references/ludwig-martin.md) — *Reference*
+- [Pierre Massenet](../references/pierre-massenet.md) — *Reference*
 - [Stéphanie BOUVET](../references/stephanie-bouvet.md) — *Reference*
 - [Yolande Poirier](../references/yolande-poirier.md) — *Reference*
 - [Ambassadeur Open Data NC @ Communauté Open Data de Nouvelle-Calédonie (à l'initiative de la CCI NC, accueillie chez OoTECH)](../volunteer/communaute-open-data-de-nouvelle-caledonie-a-l-initiative-de-la-cci-nc-accueillie-chez-ootech-ambassadeur-open-data-nc.md) — *Volunteer*
