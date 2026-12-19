@@ -7,7 +7,7 @@
   "url": "https://adriens.github.io/whoami/",
   "x-esco-retrieved": "2026-12-05",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.49.1",
+  "x-resume-version": "v1.50.0",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -5105,6 +5105,7 @@
       "x-esco-type": "skill/competence",
       "x-profile-skills": [
         "Savoir-être validé par les pairs",
+        "reference: Pierre Massenet",
         "reference: Quoc-Kim BUI",
         "reference: David BROUSTE",
         "reference: Ludwig MARTIN",
@@ -5980,6 +5981,14 @@
     }
   ],
   "x-endorsements": [
+    {
+      "author": "Pierre Massenet",
+      "date": "2026-12-19",
+      "source": "LinkedIn",
+      "attests": [
+        "http://data.europa.eu/esco/skill/22b7d99d-252f-4572-8e3c-438ea87607eb"
+      ]
+    },
     {
       "author": "Florian JEAN BAPTISTE DIT DOUDOUTE",
       "date": "2026-12-07",
