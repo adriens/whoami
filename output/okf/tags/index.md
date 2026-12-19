@@ -39,10 +39,10 @@ timestamp: '2026-12-09'
 - [frugal](frugal.md) — 11 entrées
 - [lasting-impact](lasting-impact.md) — 11 entrées
 - [neo4j](neo4j.md) — 11 entrées
+- [recognition](recognition.md) — 11 entrées
 - [saga](saga.md) — 11 entrées
 - [duckdb](duckdb.md) — 10 entrées
 - [maintainer](maintainer.md) — 10 entrées
-- [recognition](recognition.md) — 10 entrées
 - [technical-expertise](technical-expertise.md) — 10 entrées
 - [go](go.md) — 9 entrées
 - [knowledge-graph](knowledge-graph.md) — 9 entrées
