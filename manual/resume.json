@@ -345,7 +345,8 @@
         "A inauguré la série Open Data NC (Session #1, 08/12/2026, OoTECH Nouméa) avec le seul talk de la soirée : le #HackAVP comme premier cas concret open data × IA",
         "Atelier des Ambassadeurs Open Data NC (Session #1, 08/12/2026) : à partir des enseignements de l'enquête Open Data, priorisation de la « Wishlist Open Data » — quels jeux de données ouvrir en priorité sur data.gouv.nc, pour quels usages — et structuration d'un suivi transparent des demandes, demain ouvert au grand public (source : data.gouv.nc, https://www.linkedin.com/posts/datagouvnc_opendata-nouvellecaledonie-datagouvnc-activity-7536945207544692736-u49A)",
         "Session saluée par une communication conjointe CCI NC / data.gouv.nc (« illustration concrète » du croisement données publiques ouvertes × IA)",
-        "Interview vidéo OoTECH NC (18/12/2026) : « Le secret, c'est de s'y mettre » — https://youtu.be/kPoqy34Kgzc"
+        "Interview vidéo OoTECH NC (18/12/2026) : « Le secret, c'est de s'y mettre » — https://youtu.be/kPoqy34Kgzc",
+      "Rôle validé par un pair de la communauté : recommandation LinkedIn de Pierre Massenet, membre élu du bureau de la CCI NC (19/12/2026) — « talentueux et sait transmettre sa passion »"
       ],
       "x-esco-occupations": [
         {
@@ -3773,7 +3774,7 @@
       "level": "Expert",
       "keywords": [
         "Approche centrée sur l'humain (12 recos)",
-        "Enthousiasme & dynamisme (15 recos)",
+        "Enthousiasme & dynamisme (16 recos)",
         "Disponibilité & réactivité (9 recos)",
         "Relations de confiance durables (7 recos)",
         "Sens de la livraison (6 recos)",
@@ -3804,7 +3805,7 @@
           "label": "faire preuve d’enthousiasme",
           "type": "skill/competence",
           "covers": [
-            "Enthousiasme & dynamisme (15 recos)"
+            "Enthousiasme & dynamisme (16 recos)"
           ]
         },
         {
@@ -4157,6 +4158,33 @@
     }
   ],
   "references": [
+    {
+      "name": "Pierre Massenet",
+      "reference": "J’ai eu la chance de travailler avec Adrien dans le cadre d’une communauté open data, pour promouvoir les usages et l’ouverture des données. Adrien est talentueux et sait transmettre sa passion, c’est toujours un plaisir de collaborer avec lui.",
+      "x-position": "CEO – Groupe CIPAC · Membre élu du bureau de la CCI Nouvelle-Calédonie · Président de Talents Calédoniens",
+      "x-relationship": "Collègue — même équipe (Communauté Open Data de Nouvelle-Calédonie, CCI NC)",
+      "x-date": "2026-12-19",
+      "x-source": "LinkedIn",
+      "x-language": "fr",
+      "x-tags": [
+        "peer-recognition",
+        "open-data",
+        "civic-tech",
+        "community-contribution",
+        "transmission",
+        "tech-enthusiasm",
+        "pleasure-to-work-with",
+        "endorsement-court",
+        "nouvelle-caledonie"
+      ],
+      "x-esco": [
+        {
+          "uri": "http://data.europa.eu/esco/skill/22b7d99d-252f-4572-8e3c-438ea87607eb",
+          "label": "faire preuve d’enthousiasme",
+          "type": "skill/competence"
+        }
+      ]
+    },
     {
       "name": "Florian JEAN BAPTISTE DIT DOUDOUTE",
       "reference": "Bonjour à tous,\n\nUn prof qui donne envie d’apprendre et d’aller plus loin, ça mérite un petit retour quand même 😁.\n\nJ’ai eu Adrien comme prof d’interopérabilité en master MIAGE et j’ai vraiment apprécié sa façon de faire cours.\n\nJe me rappelle du premier cours où on ne savait pas vraiment expliquer ce qu’était l’interopérabilité. Au fur et à mesure, on a réussi à faire fonctionner nos outils ensemble, avec les contraintes de chacun.\n\nCe que j’ai aimé, c’est la liberté de tester des choses et les points réguliers avec la classe. Chacun venait partager ses idées, montrer ce qu’il avait fait et expliquer ses difficultés. On apprenait aussi en voyant ce que les autres proposaient.\n\nÇa change des cours habituels et ça se rapproche de ce qu’on retrouve en entreprise. Pour ma part, ça m’a donné envie de découvrir de nouvelles technos et de continuer à me donner a fond pour la suite de ma carrière.\n\nMerci Adrien pour tes conseils et ton accompagnement. J’espère qu’on aura l’occasion de se recroiser dans le milieu professionnel.",
@@ -6432,7 +6460,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.49.2",
+    "version": "v1.50.0",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
