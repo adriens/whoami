@@ -3647,7 +3647,8 @@
         "Apprendre → construire → démontrer → enseigner",
         "Curiosité naturelle",
         "Observation du réel",
-        "Flow & performance cognitive (S. Kotler)"
+        "Flow & performance cognitive (S. Kotler)",
+        "Data art — visualisation cinématique 3D de données ouvertes (Three.js, edb-noumea)"
       ],
       "x-esco": [
         {
@@ -3657,7 +3658,8 @@
           "covers": [
             "Imagination",
             "Idéation en mouvement",
-            "Rendre l'invisible visible"
+            "Rendre l'invisible visible",
+            "Data art — visualisation cinématique 3D de données ouvertes (Three.js, edb-noumea)"
           ]
         },
         {
@@ -3772,7 +3774,8 @@
           "type": "skill/competence",
           "covers": [
             "Expérimentation",
-            "Apprendre → construire → démontrer → enseigner"
+            "Apprendre → construire → démontrer → enseigner",
+            "Data art — visualisation cinématique 3D de données ouvertes (Three.js, edb-noumea)"
           ]
         }
       ],
@@ -6479,7 +6482,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.50.6",
+    "version": "v1.50.7",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
