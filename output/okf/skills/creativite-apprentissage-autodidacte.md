@@ -10,7 +10,7 @@ timestamp: '2026-12-09'
 
 **Niveau : Expert**
 
-Mots-clés : Imagination, Connexion de domaines éloignés, Pensée transdisciplinaire, Pensée systémique (feedback loops, complexité), Expérimentation, MIT Media Lab mindset, Rendre l'invisible visible, Détection d'inefficacités, Idéation en mouvement, Apprendre → construire → démontrer → enseigner, Curiosité naturelle, Observation du réel, Flow & performance cognitive (S. Kotler)
+Mots-clés : Imagination, Connexion de domaines éloignés, Pensée transdisciplinaire, Pensée systémique (feedback loops, complexité), Expérimentation, MIT Media Lab mindset, Rendre l'invisible visible, Détection d'inefficacités, Idéation en mouvement, Apprendre → construire → démontrer → enseigner, Curiosité naturelle, Observation du réel, Flow & performance cognitive (S. Kotler), Data art — visualisation cinématique 3D de données ouvertes (Three.js, edb-noumea)
 
 **Compétences ESCO :**
 - [avoir un esprit créatif](../esco/avoir-un-esprit-creatif.md) — *skill/competence*
