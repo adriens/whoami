@@ -7,7 +7,7 @@
   "url": "https://adriens.github.io/whoami/",
   "x-esco-retrieved": "2026-12-05",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.50.0",
+  "x-resume-version": "v1.50.5",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -4425,6 +4425,26 @@
         {
           "@language": "en",
           "@value": "provide assistance with job search"
+        }
+      ],
+      "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
+      "x-esco-type": "skill/competence",
+      "x-profile-skills": [
+        "Pédagogie & Transmission"
+      ]
+    },
+    {
+      "@type": "DefinedTerm",
+      "@id": "http://data.europa.eu/esco/skill/f5dc20ae-8b2f-4c9b-b4fa-e9e8c81dbcf4",
+      "termCode": "f5dc20ae-8b2f-4c9b-b4fa-e9e8c81dbcf4",
+      "name": [
+        {
+          "@language": "fr",
+          "@value": "encourager des élèves à reconnaître leurs mérites"
+        },
+        {
+          "@language": "en",
+          "@value": "encourage students to acknowledge their achievements"
         }
       ],
       "inDefinedTermSet": "http://data.europa.eu/esco/concept-scheme/skills",
