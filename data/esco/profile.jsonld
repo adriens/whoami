@@ -7,7 +7,7 @@
   "url": "https://adriens.github.io/whoami/",
   "x-esco-retrieved": "2026-12-05",
   "x-source": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-  "x-resume-version": "v1.50.8",
+  "x-resume-version": "v1.50.9",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -1481,7 +1481,8 @@
       "x-profile-skills": [
         "Data Engineering",
         "Microsoft Power Platform",
-        "Developer Relations & Communication"
+        "Developer Relations & Communication",
+        "Créativité & Apprentissage autodidacte"
       ]
     },
     {
