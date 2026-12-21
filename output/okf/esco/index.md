@@ -134,7 +134,7 @@ timestamp: '2026-12-09'
 - [favoriser le travail en équipe entre élèves](favoriser-le-travail-en-equipe-entre-eleves.md) — 1 entrées
 - [fournir du contenu multimédia](fournir-du-contenu-multimedia.md) — 1 entrées
 - [fournir une documentation technique](fournir-une-documentation-technique.md) — 3 entrées
-- [fournir une présentation visuelle des données](fournir-une-presentation-visuelle-des-donnees.md) — 3 entrées
+- [fournir une présentation visuelle des données](fournir-une-presentation-visuelle-des-donnees.md) — 4 entrées
 - [gestion de projets allégée](gestion-de-projets-allegee.md) — 1 entrées
 - [gestion de projets par méthode Agile](gestion-de-projets-par-methode-agile.md) — 3 entrées
 - [guider ses collègues](guider-ses-collegues.md) — 1 entrées

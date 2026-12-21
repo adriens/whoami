@@ -20,6 +20,8 @@ tags:
 - frugal
 - pacifique
 - nouvelle-caledonie
+- huggingface
+- mcp
 timestamp: 2025-01
 ---
 
@@ -32,4 +34,4 @@ SDK Python + CLI pour scraper les menus et tarifs d'Aquavena, service de livrais
 
 *Type : open-source*
 
-**Tags :** [accessibility](../tags/accessibility.md), [ai-agents](../tags/ai-agents.md), [api-fication](../tags/api-fication.md), [civic-tech](../tags/civic-tech.md), [data](../tags/data.md), [embeddings](../tags/embeddings.md), [frugal](../tags/frugal.md), [human-centric](../tags/human-centric.md), [iot](../tags/iot.md), [lean](../tags/lean.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-source](../tags/open-source.md), [pacifique](../tags/pacifique.md), [python](../tags/python.md), [scraping](../tags/scraping.md)
+**Tags :** [accessibility](../tags/accessibility.md), [ai-agents](../tags/ai-agents.md), [api-fication](../tags/api-fication.md), [civic-tech](../tags/civic-tech.md), [data](../tags/data.md), [embeddings](../tags/embeddings.md), [frugal](../tags/frugal.md), [huggingface](../tags/huggingface.md), [human-centric](../tags/human-centric.md), [iot](../tags/iot.md), [lean](../tags/lean.md), [mcp](../tags/mcp.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-source](../tags/open-source.md), [pacifique](../tags/pacifique.md), [python](../tags/python.md), [scraping](../tags/scraping.md)

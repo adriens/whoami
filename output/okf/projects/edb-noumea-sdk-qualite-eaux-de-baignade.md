@@ -19,6 +19,7 @@ tags:
 - saga
 - devrel
 - frugal
+- maintainer
 timestamp: 2025-09
 ---
 
@@ -35,4 +36,4 @@ Package PyPI (stack uv) scraper de la qualité des eaux de baignade à Nouméa. 
 
 *Type : open-source*
 
-**Tags :** [api-fication](../tags/api-fication.md), [civic-tech](../tags/civic-tech.md), [data](../tags/data.md), [devrel](../tags/devrel.md), [frugal](../tags/frugal.md), [go](../tags/go.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-data](../tags/open-data.md), [open-source](../tags/open-source.md), [pacifique](../tags/pacifique.md), [python](../tags/python.md), [saga](../tags/saga.md), [scraping](../tags/scraping.md)
+**Tags :** [api-fication](../tags/api-fication.md), [civic-tech](../tags/civic-tech.md), [data](../tags/data.md), [devrel](../tags/devrel.md), [frugal](../tags/frugal.md), [go](../tags/go.md), [maintainer](../tags/maintainer.md), [nouvelle-caledonie](../tags/nouvelle-caledonie.md), [open-data](../tags/open-data.md), [open-source](../tags/open-source.md), [pacifique](../tags/pacifique.md), [python](../tags/python.md), [saga](../tags/saga.md), [scraping](../tags/scraping.md)

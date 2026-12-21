@@ -27,3 +27,4 @@ Mots-clés : Imagination, Connexion de domaines éloignés, Pensée transdiscipl
 - [travailler de manière autonome](../esco/travailler-de-maniere-autonome.md) — *skill/competence*
 - [rester concentré pendant de longues périodes](../esco/rester-concentre-pendant-de-longues-periodes.md) — *skill/competence*
 - [utiliser des technologies numériques de façon créative](../esco/utiliser-des-technologies-numeriques-de-facon-creative.md) — *skill/competence*
+- [fournir une présentation visuelle des données](../esco/fournir-une-presentation-visuelle-des-donnees.md) — *skill/competence*
