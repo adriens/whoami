@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Candidate xmlns="http://www.europass.eu/1.0" xmlns:eures="http://www.europass_eures.eu/1.0" xmlns:hr="http://www.hr-xml.org/3" xmlns:oa="http://www.openapplications.org/oagis/9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.europass.eu/1.0 Candidate.xsd">
-  <hr:DocumentID schemeID="whoami-v1.50.8" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
+  <hr:DocumentID schemeID="whoami-v1.50.9" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
   <CandidateSupplier>
-    <hr:PartyID schemeID="whoami-v1.50.8" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
+    <hr:PartyID schemeID="whoami-v1.50.9" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
     <hr:PartyName>Owner</hr:PartyName>
     <PersonContact>
       <PersonName>
@@ -2471,7 +2471,7 @@
       <Title>Référentiel ESCO</Title>
       <Other>
         <Title>Créativité &amp; Apprentissage autodidacte</Title>
-        <Description>&lt;ul&gt;&lt;li&gt;avoir un esprit créatif&lt;/li&gt;&lt;li&gt;combiner plusieurs domaines de connaissances&lt;/li&gt;&lt;li&gt;pensée systémique&lt;/li&gt;&lt;li&gt;faire preuve de curiosité&lt;/li&gt;&lt;li&gt;démontrer une volonté d’apprendre&lt;/li&gt;&lt;li&gt;gérer le développement professionnel personnel&lt;/li&gt;&lt;li&gt;suivre les tendances technologiques&lt;/li&gt;&lt;li&gt;développer des idées créatives&lt;/li&gt;&lt;li&gt;identifier des améliorations de procédés&lt;/li&gt;&lt;li&gt;réfléchir de manière analytique&lt;/li&gt;&lt;li&gt;penser de manière proactive&lt;/li&gt;&lt;li&gt;travailler de manière autonome&lt;/li&gt;&lt;li&gt;rester concentré pendant de longues périodes&lt;/li&gt;&lt;li&gt;utiliser des technologies numériques de façon créative&lt;/li&gt;&lt;/ul&gt;</Description>
+        <Description>&lt;ul&gt;&lt;li&gt;avoir un esprit créatif&lt;/li&gt;&lt;li&gt;combiner plusieurs domaines de connaissances&lt;/li&gt;&lt;li&gt;pensée systémique&lt;/li&gt;&lt;li&gt;faire preuve de curiosité&lt;/li&gt;&lt;li&gt;démontrer une volonté d’apprendre&lt;/li&gt;&lt;li&gt;gérer le développement professionnel personnel&lt;/li&gt;&lt;li&gt;suivre les tendances technologiques&lt;/li&gt;&lt;li&gt;développer des idées créatives&lt;/li&gt;&lt;li&gt;identifier des améliorations de procédés&lt;/li&gt;&lt;li&gt;réfléchir de manière analytique&lt;/li&gt;&lt;li&gt;penser de manière proactive&lt;/li&gt;&lt;li&gt;travailler de manière autonome&lt;/li&gt;&lt;li&gt;rester concentré pendant de longues périodes&lt;/li&gt;&lt;li&gt;utiliser des technologies numériques de façon créative&lt;/li&gt;&lt;li&gt;fournir une présentation visuelle des données&lt;/li&gt;&lt;/ul&gt;</Description>
       </Other>
     </Others>
     <Others>
