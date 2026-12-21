@@ -474,7 +474,7 @@
       "summary": "Publication de réutilisations sur le portail open data officiel de Nouvelle-Calédonie : analyse et visualisation de données publiques locales à fort impact sociétal (sécurité maritime, qualité des eaux de baignade, sécurité routière). Démarche #techforgood et innovation frugale.",
       "highlights": [
         "Attaques de requins NC : dataset Kaggle, 3 notebooks d'analyse géospatiale, rapport PDF généré via Quarto — sécurité maritime citoyenne documentée en data science",
-        "Eaux de baignade Nouméa : package Python edb-noumea (PyPI v0.4.0), TUI Go, données live — réutilisation publiée et maintenue sur data.gouv.nc",
+        "Eaux de baignade Nouméa : package Python edb-noumea (PyPI v0.4.0), TUI Go, données live — réutilisation publiée sur data.gouv.nc, maintenue jusqu'à la refonte du site source (décembre 2026), clôturée par une visualisation 3D Three.js",
         "Pattern reproductible #techforgood : open data → scraping → dataset Kaggle → notebooks → rapport Quarto"
       ],
       "x-esco-occupations": [
@@ -5960,18 +5960,25 @@
         "open-source",
         "open-data",
         "pacifique",
-        "nouvelle-caledonie"
+        "nouvelle-caledonie",
+        "saga",
+        "devrel",
+        "frugal"
       ],
       "startDate": "2025-09",
-      "description": "Package PyPI (stack uv) scraper de la qualité des eaux de baignade à Nouméa. Écosystème complet : TUI Go/BubbleTea, dataset Kaggle, live CSV data, graphiques automatiques. v0.4.0 mai 2026.",
+      "description": "Package PyPI (stack uv) scraper de la qualité des eaux de baignade à Nouméa. Écosystème complet : TUI Go/BubbleTea, dataset Kaggle, live CSV data, graphiques automatiques, serveur MCP, expérience 3D Three.js. v0.4.0 mai 2026. Clôturé en décembre 2026 : la refonte du site de la Ville de Nouméa ne permet plus de lire les données et ne présente plus les relevés de pollution — fin de la saga célébrée par une œuvre data-driven cinématique.",
       "highlights": [
-        "Activement maintenu — v0.4.0 mai 2026",
+        "Maintenu de septembre 2025 à décembre 2026 (v0.4.0 mai 2026) — historique quotidien des relevés (E. coli, entérocoques) préservé en CSV versionné, mis à jour par GitHub Actions : https://github.com/adriens/edb-noumea-data",
+        "Finale (décembre 2026) : visualisation cinématique 3D en Three.js de près d'un an de relevés — vol « 4 dimensions » au-dessus des plages de Nouméa (espace + temps), anneaux de qualité par zone, barres par point de prélèvement, timeline des ouvertures/fermetures de baignade ; interactive (souris, tactile, manette), pensée pour un écran de surf shop. Code : https://github.com/adriens/edb-noumea-threejs — démo : https://adriens.github.io/edb-noumea-threejs/ — article : https://dev.to/adriens/i-created-an-cinematic-data-driven-artwork-from-ocean-pollution-w-threejs-3882 — vidéo : https://youtu.be/-IE4Tg2EMvw",
+        "Pistes ML révélées par la visualisation : corrélations de pollution entre plages, et prévision de la qualité de l'eau par site à partir de l'historique des pluies (données à demander à data.gouv.nc)",
         "HuggingFace MCP Space : rastadidi/edb-noumea — serveur MCP pour accès direct aux données de qualité des eaux depuis les agents IA",
         "Écosystème complet : PyPI + Kaggle + GitHub Actions + TUI Go",
         "Exemple de data citizen appliqué au quotidien",
-        "Genèse documentée dans une série LinkedIn Pulse 2019 : API REST → SVG badges → Twitter bot → AR → smart city (5 articles)"
+        "Genèse documentée dans une série LinkedIn Pulse 2019 : API REST → SVG badges → Twitter bot → AR → smart city (5 articles)",
+        "Saga documentée : playlist YouTube dédiée (9 vidéos), articles Dev.to, composants multiples (SDK PyPI, TUI Go, repo de données, MCP Space, Three.js)"
       ],
-      "url": "https://pypi.org/project/edb-noumea/"
+      "url": "https://pypi.org/project/edb-noumea/",
+      "endDate": "2026-12"
     },
     {
       "name": "odata-ncl — Open Data Citoyenne Nouvelle-Calédonie",
@@ -6472,7 +6479,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.50.5",
+    "version": "v1.50.6",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
