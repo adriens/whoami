@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: saga
-description: 11 entrées taguées « saga »
+description: 12 entrées taguées « saga »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 11 entrées du profil.
+Concept transversal reliant 12 entrées du profil.
 
 - [API domaine.nc — Création de l'interopérabilité des noms de domaine .NC](../projects/api-domaine-nc-creation-de-l-interoperabilite-des-noms-de-domaine-nc.md) — *Project*
 - [ColisNC — Écosystème open source suivi de colis OPT-NC](../projects/colisnc-ecosysteme-open-source-suivi-de-colis-opt-nc.md) — *Project*
@@ -19,4 +19,5 @@ Concept transversal reliant 11 entrées du profil.
 - [auptitcafe — SDK scraping cafés & restaurants NC](../projects/auptitcafe-sdk-scraping-cafes-restaurants-nc.md) — *Project*
 - [duckdb-apt — Extension DuckDB Community](../projects/duckdb-apt-extension-duckdb-community.md) — *Project*
 - [duckdb-brew — Extension DuckDB Community](../projects/duckdb-brew-extension-duckdb-community.md) — *Project*
+- [edb-noumea — SDK qualité eaux de baignade](../projects/edb-noumea-sdk-qualite-eaux-de-baignade.md) — *Project*
 - [geol — CLI de gestion des End-of-Life](../projects/geol-cli-de-gestion-des-end-of-life.md) — *Project*

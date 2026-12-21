@@ -1,13 +1,13 @@
 ---
 type: Tag
 title: devrel
-description: 23 entrées taguées « devrel »
+description: 24 entrées taguées « devrel »
 resource: https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json
 tags: []
 timestamp: '2026-12-09'
 ---
 
-Concept transversal reliant 23 entrées du profil.
+Concept transversal reliant 24 entrées du profil.
 
 - [Speaker — NODES 2024 (Conférence internationale Neo4j)](../awards/speaker-nodes-2024-conference-internationale-neo4j.md) — *Award*
 - [Speaker — Open Data NC Session #1 @ CCI Nouvelle-Calédonie](../awards/speaker-open-data-nc-session-1-cci-nouvelle-caledonie.md) — *Award*
@@ -18,6 +18,7 @@ Concept transversal reliant 23 entrées du profil.
 - [Helia Monitor — Stack monitoring consommation mobile OPT-NC](../projects/helia-monitor-stack-monitoring-consommation-mobile-opt-nc.md) — *Project*
 - [MCP OPT-NC — Offres d'emploi Hugging Face](../projects/mcp-opt-nc-offres-d-emploi-hugging-face.md) — *Project*
 - [Open Data RH OPT-NC — Expérience candidat augmentée par l'IA](../projects/open-data-rh-opt-nc-experience-candidat-augmentee-par-l-ia.md) — *Project*
+- [edb-noumea — SDK qualité eaux de baignade](../projects/edb-noumea-sdk-qualite-eaux-de-baignade.md) — *Project*
 - [resume-to-pokemon — CV en données × PokéAPI × embeddings](../projects/resume-to-pokemon-cv-en-donnees-pokeapi-embeddings.md) — *Project*
 - [208 articles techniques — Dev.to](../publications/208-articles-techniques-dev-to.md) — *Publication*
 - [Analyse de l'historique Netflix avec Power BI — LinkedIn Pulse](../publications/analyse-de-l-historique-netflix-avec-power-bi-linkedin-pulse.md) — *Publication*

@@ -20,9 +20,9 @@ timestamp: '2026-12-09'
 - [open-data](open-data.md) — 25 entrées
 - [ai-agents](ai-agents.md) — 24 entrées
 - [api-fication](api-fication.md) — 24 entrées
+- [devrel](devrel.md) — 24 entrées
 - [mentorat](mentorat.md) — 24 entrées
 - [pedagogy](pedagogy.md) — 24 entrées
-- [devrel](devrel.md) — 23 entrées
 - [devsecops](devsecops.md) — 21 entrées
 - [opt-nc](opt-nc.md) — 19 entrées
 - [innovation](innovation.md) — 18 entrées
@@ -34,13 +34,13 @@ timestamp: '2026-12-09'
 - [java](java.md) — 13 entrées
 - [knowledge-sharing](knowledge-sharing.md) — 13 entrées
 - [python](python.md) — 13 entrées
+- [frugal](frugal.md) — 12 entrées
+- [saga](saga.md) — 12 entrées
 - [student-recommendation](student-recommendation.md) — 12 entrées
 - [tech-enthusiasm](tech-enthusiasm.md) — 12 entrées
-- [frugal](frugal.md) — 11 entrées
 - [lasting-impact](lasting-impact.md) — 11 entrées
 - [neo4j](neo4j.md) — 11 entrées
 - [recognition](recognition.md) — 11 entrées
-- [saga](saga.md) — 11 entrées
 - [duckdb](duckdb.md) — 10 entrées
 - [maintainer](maintainer.md) — 10 entrées
 - [technical-expertise](technical-expertise.md) — 10 entrées
