@@ -3778,6 +3778,14 @@
             "Apprendre → construire → démontrer → enseigner",
             "Data art — visualisation cinématique 3D de données ouvertes (Three.js, edb-noumea)"
           ]
+        },
+        {
+          "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+          "label": "fournir une présentation visuelle des données",
+          "type": "skill/competence",
+          "covers": [
+            "Data art — visualisation cinématique 3D de données ouvertes (Three.js, edb-noumea)"
+          ]
         }
       ],
       "x-europass": "transversal"
@@ -5967,7 +5975,8 @@
         "nouvelle-caledonie",
         "saga",
         "devrel",
-        "frugal"
+        "frugal",
+        "maintainer"
       ],
       "startDate": "2025-09",
       "description": "Package PyPI (stack uv) scraper de la qualité des eaux de baignade à Nouméa. Écosystème complet : TUI Go/BubbleTea, dataset Kaggle, live CSV data, graphiques automatiques, serveur MCP, expérience 3D Three.js. v0.4.0 mai 2026. Clôturé en décembre 2026 : la refonte du site de la Ville de Nouméa ne permet plus de lire les données et ne présente plus les relevés de pollution — fin de la saga célébrée par une œuvre data-driven cinématique.",
@@ -6117,7 +6126,8 @@
         "pacifique",
         "nouvelle-caledonie",
         "saga",
-        "hackathon"
+        "hackathon",
+        "huggingface"
       ],
       "startDate": "2023-05",
       "description": "Package PyPI de scraping des données de cafés et restaurants en Nouvelle-Calédonie : prix, noms de plats, recettes et images. Pipeline complet de données avec GitHub Actions pour l'archivage live, dataset et notebooks Kaggle, agent chat HuggingFace, landing page data-driven et série dédiée sur Dev.to.",
@@ -6148,7 +6158,9 @@
         "lean",
         "frugal",
         "pacifique",
-        "nouvelle-caledonie"
+        "nouvelle-caledonie",
+        "huggingface",
+        "mcp"
       ],
       "startDate": "2025-01",
       "description": "SDK Python + CLI pour scraper les menus et tarifs d'Aquavena, service de livraison de repas diététiques en Nouvelle-Calédonie. Support de 8+ régimes alimentaires (méditerranéen, low carb, végétarien, sportif…), tarifs en XPF, filtrage par jour. Intégration Claude Skill + HuggingFace Space. Déclencheur : un proche malvoyant incapable de lire les menus pour passer commande — zéro expertise accessibilité préalable, approche Design Thinking.",
@@ -6484,7 +6496,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.50.8",
+    "version": "v1.50.9",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
