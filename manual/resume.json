@@ -344,6 +344,7 @@
       "highlights": [
         "A inauguré la série Open Data NC (Session #1, 08/12/2026, OoTECH Nouméa) avec le seul talk de la soirée : le #HackAVP comme premier cas concret open data × IA",
         "Atelier des Ambassadeurs Open Data NC (Session #1, 08/12/2026) : à partir des enseignements de l'enquête Open Data, priorisation de la « Wishlist Open Data » — quels jeux de données ouvrir en priorité sur data.gouv.nc, pour quels usages — et structuration d'un suivi transparent des demandes, demain ouvert au grand public (source : data.gouv.nc, https://www.linkedin.com/posts/datagouvnc_opendata-nouvellecaledonie-datagouvnc-activity-7536945207544692736-u49A)",
+        "Première demande portée en ambassadeur (22/12/2026) : ouverture officielle sur data.gouv.nc du jeu de données de qualité des eaux de baignade de Nouméa, argumentée par ses propres réalisations comme cas d'usage concrets — SDK open source edb-noumea (PyPI), plus d'un an d'historique collecté en CSV versionné, serveur MCP, visualisation cinématique 3D Three.js — demande devenue nécessaire depuis que la refonte du site de la Ville de Nouméa ne publie plus les relevés",
         "Session saluée par une communication conjointe CCI NC / data.gouv.nc (« illustration concrète » du croisement données publiques ouvertes × IA)",
         "Interview vidéo OoTECH NC (18/12/2026) : « Le secret, c'est de s'y mettre » — https://youtu.be/kPoqy34Kgzc",
         "Rôle validé par un pair de la communauté : recommandation LinkedIn de Pierre Massenet, membre élu du bureau de la CCI NC (19/12/2026) — « talentueux et sait transmettre sa passion »"
@@ -5974,6 +5975,7 @@
         "Maintenu de septembre 2025 à décembre 2026 (v0.4.0 mai 2026) — historique quotidien des relevés (E. coli, entérocoques) préservé en CSV versionné, mis à jour par GitHub Actions : https://github.com/adriens/edb-noumea-data",
         "Finale (décembre 2026) : visualisation cinématique 3D en Three.js de près d'un an de relevés — vol « 4 dimensions » au-dessus des plages de Nouméa (espace + temps), anneaux de qualité par zone, barres par point de prélèvement, timeline des ouvertures/fermetures de baignade ; interactive (souris, tactile, manette), pensée pour un écran de surf shop. Code : https://github.com/adriens/edb-noumea-threejs — démo : https://adriens.github.io/edb-noumea-threejs/ — article : https://dev.to/adriens/i-created-an-cinematic-data-driven-artwork-from-ocean-pollution-w-threejs-3882 — vidéo : https://youtu.be/-IE4Tg2EMvw",
         "Pistes ML révélées par la visualisation : corrélations de pollution entre plages, et prévision de la qualité de l'eau par site à partir de l'historique des pluies (données à demander à data.gouv.nc)",
+        "Suite donnée à la clôture : demande d'ouverture officielle du jeu de données soumise le 22/12/2026 via la démarche des Ambassadeurs Open Data NC, l'écosystème edb-noumea (SDK, historique, MCP, Three.js) servant de cas d'usage concrets — de la donnée collectée par un citoyen vers l'open data institutionnel",
         "HuggingFace MCP Space : rastadidi/edb-noumea — serveur MCP pour accès direct aux données de qualité des eaux depuis les agents IA",
         "Écosystème complet : PyPI + Kaggle + GitHub Actions + TUI Go",
         "Exemple de data citizen appliqué au quotidien",
@@ -6482,7 +6484,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.50.7",
+    "version": "v1.50.8",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
