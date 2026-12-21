@@ -10,7 +10,7 @@ url: https://youtu.be/-0tPOtieKfU
 views: 4
 ---
 
-Pitch d'Élodie, étudiante en Master MIAGE (2ème année, en alternance) à l'IAE de l'UNC, prononcé sur scène au salon Tech&Co (05/11/2026, cérémonie de remise des prix « Concours OPT & #HackAVP », salle James Cook) pour représenter l'IAE-UNC, entre la présentation du hackathon et l'annonce des lauréats. Publié sur la chaîne pour valoriser le Master MIAGE de l'IAE et ses compétences en éloquence.
+Pitch d'Élodie Tran (https://www.linkedin.com/in/elodie-tran-a9624322a/), étudiante en Master MIAGE (2ème année, en alternance) à l'IAE de l'UNC, prononcé sur scène au salon Tech&Co (05/11/2026, cérémonie de remise des prix « Concours OPT & #HackAVP », salle James Cook) pour représenter l'IAE-UNC, entre la présentation du hackathon et l'annonce des lauréats. Prise de parole rendue possible par l'organisation du #HackAVP (Adrien, co-organisateur), qui a ouvert la scène de la cérémonie à une étudiante de la promotion MIAGE engagée dans le hackathon. Publié sur la chaîne pour valoriser le Master MIAGE de l'IAE et ses compétences en éloquence.
 
 - Le point commun entre la MIAGE et Harvard : apprendre avec des cas concrets (1ère IAE en 1955, inspirée de la méthode des cas)
 - MIAGE = Méthodes Informatiques Appliquées à la Gestion des Entreprises : double compétence informatique + management
