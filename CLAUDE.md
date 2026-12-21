@@ -434,6 +434,8 @@ Une **saga** est un projet ou thème exploré progressivement sur plusieurs méd
 
 **Sagas actives** : ColisNC, domaine.nc, temps d'attente OPT-NC, geol, auptitcafe
 
+**Sagas clôturées** : edb-noumea (2025-09 → 2026-12 — refonte du site source de la Ville de Nouméa, finale Three.js)
+
 **Pourquoi c'est important** : le tag `saga` permet de filtrer les projets qui illustrent la capacité à construire un écosystème complet autour d'un problème — signal fort de profondeur et de durabilité, contrairement à un one-shot.
 
 ## Taxonomie `x-tags` canonique
