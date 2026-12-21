@@ -1,0 +1,447 @@
+Hello, aujourd'hui on va parler Open
+Data et Smart City euh avec de la
+créativité et de la curiosité. Donc euh
+ces temps-ci, il pleut pas mal à Nouméa
+et donc l'impact sur les zones de
+baignade se fait ressentir. Euh donc ici
+ce petit widget sur mon bureau KDE
+indique que ce n'est pas catastrophique
+mais quand même que c'est pas
+fantastique fantastique au niveau euh
+qualité des eaux de baignade.
+En tout cas, à la Baie des Citrons qui
+est mon spot de natation.
+Donc on va venir un peu sur le bouquin
+que je suis en train de lire en ce
+moment sur The Art of Impossible. Donc
+pour ceux que ça intéresse, super
+bouquin, je l'ai pas encore fini euh
+mais je vous le conseille très très
+chaudement
+très chaleureusement. Et on va parler de
+curiosité puisque en ce qui me concerne,
+c'est vraiment mon moteur principal et
+puis ce qu'il y a de bien avec la
+curiosité, c'est que plus on est
+curieux, plus on reste curieux et donc
+très rapidement, je je vais pas faire un
+résumé du bouquin, je vais faire un
+petit peu de paraphrase.
+Je vais essayer d'être le plus le plus
+concis possible et de parler juste de de
+cette partie-là et de voir jusqu'où ça
+nous a amené à la fin.
+Euh
+donc euh comment est-ce qu'on fait pour
+être pour être endurant dans l'Open
+Data, dans l'innovation, dans rester ?
+Euh donc et ben en fait pour moi, c'est
+la curiosité.
+Voilà, c'est pourquoi, comment, tiens et
+si et si ceci et si cela.
+Donc il s'avère que quand on est curieux
+de sur un sujet, n'importe lequel, et
+ben en fait, on peut travailler
+beaucoup, on peut apprendre beaucoup euh
+et sans avoir l'impression d'avoir de
+beaucoup travailler en fait. Avec un peu
+de discipline, ça marche très très bien.
+Euh et puis l'avantage, c'est que quand
+on a ce genre de discipline, et ben en
+fait, on a l'impression de s'amuser donc
+on voit pas le temps passer, on ressent
+pas l'effort, on a un super état de flow
+et donc c'est super cool, moi j'adore
+ça.
+Donc euh et puis quand le travail
+devient un jeu, et ben euh voilà, on
+entre dans le de l'un Infinite Game. Et
+donc, ça c'est une notion dont tu as
+déjà parlé euh mais Simon Sinek. Donc,
+je vais pas creuser ce sujet-là, c'est
+pas le sujet euh aujourd'hui.
+Mais vraiment, c'est euh c'est un peu
+comme dans la vie euh euh
+l'Open Data améliorer la société, il y a
+pas vraiment de il y a pas vraiment de
+fin. Si on veut mettre une fin, c'est
+à mon sens, c'est un petit peu dommage.
+Et donc, les grandes boîtes comme Apple,
+Steve Jobs, et ben, eux, ils jouaient
+dans l'Infinite Game. Donc, voilà pour
+euh pour l'intro. Euh l'Infinite Game
+pour moi, euh une partie en tout cas,
+euh c'est les Smart Cities et en
+l'occurrence, Nouméa pour montrer que
+avec très peu d'efforts,
+on peut faire de la de la Smart City
+et euh même depuis son canapé et sans
+infrastructure euh délirante ni
+investissement super important.
+Donc là, aujourd'hui, euh ça parle de la
+Smart City euh à Nouméa, de la qualité
+des eaux de baignade.
+Euh et puis, comme vous pouvez voir, euh
+ça veut dire qu'on peut aussi faire de
+l'IoT, de la créativité. Donc là, des
+notifs directement sur ma sur ma Smart
+Watch que j'utilise pour nager. Donc, ça
+veut dire vraiment euh
+une Citizen Experience qui est qui est
+vraiment cool, quoi. Vraiment sympa et
+puis, pour apprendre, s'amuser.
+Voilà. Donc là, focus sur euh la qualité
+des eaux de baignade que je pousse
+depuis longtemps euh sur GitHub.
+Et donc, les données sont versionnées
+euh en CSV super facile à utiliser. Je
+vous mettrai le lien des
+des vidéos directement euh dans le
+YouTube.
+Et donc, vraiment, c'est un super
+terrain de jeu et plus on attend et plus
+on maintient le SDK, et bien, au plus on
+va pouvoir découvrir des choses. Et là,
+on revient sur le sujet de la curiosité.
+Et également euh récemment, donc là, bon
+ben voilà, c'était en mars, il y avait
+un hackathon.
+Euh et moi, je me suis concentré sur
+déterminer un algorithme
+pour se baigner avec davantage de
+sécurité euh et surtout euh
+par rapport aux pluies et à qualité de
+l'eau de baignade voir s'il y avait des
+des corrélations.
+Et euh entre guillemets, j'ai prototypé,
+attention hein, il y a aucun engagement
+là-dessus, un prototypage de
+d'algorithme de décision pour pouvoir se
+baigner en eau libre. Donc moi c'est ce
+qui m'intéresse le plus. Donc là par
+exemple directement le facteur
+aggravant, c'est après des fortes pluies
+et bien euh plutôt éviter. Donc là moi
+ce matin je suis allé me baigner mais
+dans une zone protégée. Par exemple, il
+y a eu des fortes pluies donc protégée
+par par le le filet de l'Anse de la Baie
+des Citrons en l'occurrence.
+Côté data, euh les datas officielles, ça
+consiste en une page web avec euh
+baignade autorisée donc un drapeau bleu
+ou pas
+et puis euh également le le PDF donc pas
+interopérable, c'est pas du CSV,
+attention euh qui donne euh les dates de
+prélèvement, les lieux.
+Donc on voit qu'on a ici euh de la
+géoloc, ici on a euh du temps, euh des
+heures et puis euh des concentrations
+euh de bactéries. Voilà. Donc en terme
+de data, on a tout ça et par-dessus ça
+et bien moi je suis venu développer
+un SDK euh disponible sur PyPI comme on
+va voir. Donc là tout est en open source
+hein donc il y a pas de
+il y a une licence également.
+Donc voilà, MIT.
+Donc allez-y, faites-vous plaisir. Euh
+il y a un notebook qui explique sur
+Kaggle comment utiliser euh le SDK.
+Et puis en sortie euh il y a un dataset
+qui est produit euh comme ça euh il peut
+être facilement référencé et puis on
+peut venir euh s'amuser dessus.
+Voilà un petit peu pour la partie data,
+le SDK sur PyPI donc aussi simple que
+que pip install ou avec uv également et
+puis
+quelques docs sur comment utiliser euh
+le SDK. Voilà un petit peu où on en est.
+Grâce à ce SDK
+euh tous les jours, ce qui se passe,
+c'est que on a une GitHub Action qui
+vient. Donc voyez, 24 juillet, 23
+juillet, 22 juillet, hein, donc ça ça va
+très vite. Et qui met à jour euh les
+données.
+Donc dans le répertoire data où on
+retrouve un jeu statique avec les
+références des plages et du mapping.
+Et euh les détails. Donc les détails, on
+retrouve un peu le PDF mais en mode CSV
+super organisé avec des euh des ID de
+points de prélèvement, des
+concentrations. Euh des dates, donc il y
+a la date et l'heure, donc un timestamp,
+euh des localisations, des noms de
+spots.
+Donc voilà, on voit qu'on a le détail.
+Également, on a le détail en version
+historisée qu'on avait avant uniquement
+dans Git. Mais là maintenant, pour le
+rendre plus facile à utiliser et vous
+allez voir pourquoi euh ensuite, et bien
+j'ai tout mis dans un seul CSV, donc
+tout est entassé ici euh
+quotidiennement, si jamais il y a des
+nouvelles données.
+Et ensuite, il y a le fichier
+Donc qui indique euh si la baignade est
+autorisée, comme c'est fait sur le site
+web. Et puis vous l'aurez compris, il y
+a le résumé historique qui, pareil,
+accumule ça au cours du temps.
+Voilà pour la partie euh data. Et euh
+l'idée euh
+qui m'est venue avec euh ces données-là,
+ça a été de me dire, suite à ça, donc ce
+matin, je vais euh sur le spot
+et euh donc je tombe là-dessus. Donc là,
+on va analyser tout ça et voir un petit
+peu euh la créativité et la curiosité
+qui génère tout ça. Donc l'expérience
+euh nageur, on va dire, nageur connecté,
+euh c'est de se dire "Bon ben tiens, il
+y a le drapeau euh jaune en présentiel,
+donc sur le spot euh de la BD."
+Ensuite, je vais sur le panneau
+euh de la ville de Nouméa avec
+l'indicateur qui dit que la qualité de
+l'eau est moyenne, donc c'est pas
+génial.
+Mais euh c'est ac- c'est c'est on va
+dire c'est acceptable.
+Et ici, il y a les données. Euh là, je
+n'ai pas assez zoomé, mais il y a les
+données euh des relevés que je vous ai
+montrés tout à l'heure en version euh
+PDF, mais uniquement avec la version euh
+de la BDC Citron.
+Donc voilà un peu euh moi comment j'ai
+j'ai vu la chose et je me suis dit
+"Tiens,
+euh qu'est-ce qui se passerait si
+j'étais un genre de Superman et je
+pouvais m'envoler au-dessus de Nouméa,
+donc euh en trois dimensions,
+et puis regarder euh tous les drapeaux
+euh de toutes les pages s'il y avait un
+drapeau. Donc ça, c'est la première
+chose.
+Et puis si je pouvais me balader dans le
+temps,
+alors dans le futur
+probablement pas encore, quoi que si
+j'avais les bonnes données, mais surtout
+dans le passé, euh voir euh tout ça.
+Donc ça veut dire qu'on va faire un
+voyage en quatre dimensions. Alors, nous
+sommes des êtres qui vivons en trois
+dimensions, en tout cas, on peut pas
+manipuler tellement la quatrième
+dimension, mais donc créer quelque chose
+au-dessus de ça.
+Et donc euh j'ai eu l'idée euh de venir
+jouer avec toutes ces données avec
+Three.js
+et construire une expérience euh autour
+de tout ça.
+Et donc euh voilà. Donc ça nous a donné
+ça nous amène dans la repo
+EDBNoumeaThree.js qui est pareil, hein,
+qui est open. Donc le code est là. Vous
+pouvez venir jouer avec
+ou venir euh jouer sur le site.
+Et on va démarrer l'expérience euh
+navigateur.
+Donc déjà, on voit qu'il y a une
+cinématique. Euh je lance euh le site
+web.
+Il y a une position, une rotation et
+puis euh quelque chose démarre, une
+visualisation démarre.
+Et je vais mettre sur pause.
+Donc voilà. Donc déjà, ici, on voit euh
+des notifications ici qui indiquent euh
+des statuts de baignade.
+Ici, dans la timeline, on voit euh
+baignade autorisée, la couleur comme sur
+le comme sur le drapeau.
+Ensuite, on voit de grands cercles avec
+le petit effet de de shading sur l'océan
+qui est qui est bien cool. Donc ça le
+cercle qui indique
+si la baignade est de qualité très
+satisfaisante, moyennement satisfaisante
+ou baignade vraiment déconseillée. C'est
+ce que je vous ai montré tout à l'heure
+sur le panneau. Donc là vraiment on est
+en 3D, je vous avais dit hein,
+l'effet Superman.
+Donc ça c'est pour la première chose.
+Ensuite, on observe que
+donc
+le chaque anneau essaie d'englober dans
+la mesure du possible la zone de
+baignade. Donc là par exemple à la BD
+ici pour ceux qui connaissent, on a des
+bouées. [raclement de gorge]
+À l'Anse Vata ici, c'est une zone pour
+le windsurf, la wing
+ou moi je fais du du prone aussi.
+Donc voilà, ça se passe ici. Donc ici il
+y a le spot de kite.
+Ici aussi il y a un spot de kite.
+Ensuite Magenta où on peut faire du
+windsurf, ce genre de choses.
+Et puis là-bas au bout, on a le coin
+d'eau beach. Voilà.
+Donc toujours avec l'arc de cercle qui
+essaie d'embrasser au mieux
+la zone de baignade puisque c'est beau
+et puis c'est géométriquement
+géométriquement simple.
+Ensuite sur chaque spot
+donc là on va se mettre en face de la
+BD.
+On voit que grosso modo et bien il y a
+les lieux de prélèvement donc face The
+Beach House.
+Voilà avec euh
+E. coli
+entérocoque. Voilà. Donc on a les
+prélèvements, les lieux et
+et la qualité donc la couleur
+par rapport à l'acceptabilité aux normes
+européennes et puis la hauteur qui
+indique la quantité.
+Donc voilà un peu comment se lit
+le graphique.
+Je pense que j'ai tout présenté. Ici
+la légende.
+Donc comme je vous l'ai dit hein
+les anneaux
+et puis
+voilà. Donc ce que je vais faire c'est
+que je vais fermer la visualisation et
+maintenant que vous écoutez expliquer,
+on va lancer et puis on va juste passer
+en mode spectacle.
+Voilà donc cinématique d'introduction.
+Donc on voit ce qui est intéressant
+c'est la baignade ré-autorisée. Donc on
+a les changements vu qu'on a l'état
+avant après donc ça ça veut dire qu'on
+peut pousser des notifications.
+Donc c'est vraiment sympa.
+Là en l'occurrence voilà interdiction
+temporaire magenta 21 octobre 2025 donc
+vous voyez plus on attend mieux c'est
+puisque on a de plus en plus de données.
+Donc c'est vraiment vraiment
+intéressant. J'ai une
+un écran tactile donc avec les deux
+doigts je peux me balader, je peux
+dézoomer, voir
+et puis hum
+commencer à imaginer des corrélations.
+Donc là très facilement on voit vu qu'on
+est en altitude donc on prend de
+l'altitude pour le coup
+on prend de la hauteur et on peut très
+facilement visualiser les corrélations
+entre les spots
+voir est-ce que quand c'est vert c'est
+vert partout, est-ce que quand c'est
+jaune c'est jaune un petit peu dans les
+mêmes zones
+et voir s'il y a des spots qui sont plus
+fréquents que d'autres ou s'il y a
+des spots qui sont infréquentables en
+même temps.
+Voilà donc je n'ai pas
+je n'ai pas les données de pluie mais si
+on les avait ça serait vraiment super
+cool de pouvoir travailler ces
+corrélations et voir les sensibilités de
+chaque spot aux pluies.
+Donc là on voit qu'il y a un gros strike
+sur magenta Pierre Vernier Ansvata et
+des citrons donc à tous les coups là il
+y a eu des grosses pluies
+en mars
+2026 donc mars souvent il pleut hein
+donc c'est pas totalement étonnant.
+Ce qui est sympa aussi avec le shader
+c'est les petits effets
+d'ondes
+sur l'eau qui rendent les choses
+faciles à lire
+et puis peut-être imaginer des effets de
+de diffusion aussi. Donc voilà, sachant
+que les spots de prélèvement sont très
+ponctuels. Donc ça ça pourrait être
+vraiment intéressant aussi à travailler.
+Donc là je vais juste repositionner.
+Euh je vais me positionner
+en face de la BD. Donc là l'interface
+est vraiment sympa.
+Euh on va se mettre comme ça. Moi je
+nage beaucoup dans cette zone-là en
+fait. Donc quand je fais du prone, la
+natation est beaucoup ici. Donc on voit
+que souvent à la BD,
+c'est souvent au centre que c'est rouge.
+Donc ça veut dire que ben il vaut mieux
+éviter par exemple.
+Euh ah ben là voilà, je fais mentir donc
+face à la gainche parfois
+il y a de il y a du ruissellement.
+Et voilà, baignade réautorisée, magenta
+BD citron. Donc on a tous les events
+comme ça. On peut tout rejouer à
+volonté, on peut se balader
+dans le temps, dans l'espace. C'est
+vraiment super satisfaisant.
+Et ça donne vraiment des idées de
+travailler sur les corrélations entre
+plage et lieu de prélèvement par
+exemple.
+Donc
+voilà, bon évidemment on n'a pas de
+plusieurs années hein, on a
+peu de données pour l'instant à mon
+niveau. Mais en tout cas, c'est de
+l'open data et puis là on voit
+on voit tout ça rejouer le passé en
+live.
+Sur une télé ça rend également super
+bien. C'est très beau, les petits effets
+de shading voilà et donc ça ouvre des
+perspectives s'il y en a qui veulent
+jouer avec ça avec de Unity ou des
+ou le framework de leur choix.
+Voilà, ça va on va laisser clore la démo
+toute seule, 21 juillet 2026, on arrive
+au bout de la démo. On voit que le coin
+d'Oubitch est très souvent vert, en tout
+cas c'est une impression qu'on a.
+Et ça peut être vérifié très facilement
+avec les données qui sont mises à
+disposition sur EDB Nouméa data.
+Et voilà, fin de la cinématique, ça
+bouge, on est Nouméa by night.
+Fin de la démo.
+Voilà, donc l'open data, c'est cool,
+restez curieux, euh utilisez les données
+quel que soit votre expérience,
+apprenez, restez curieux, surtout restez
+curieux. Et vous arriverez à produire
+des trucs vraiment sympas en web coding,
+pourquoi pas, du moment que vous
+apprenez des choses, c'est cool. Alors
+voilà,
+amusez-vous et tata bisous, bon weekend.
+Ciao.

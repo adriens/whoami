@@ -3,12 +3,12 @@ id: "PL7GdrgVAWcDgq8B_A-hJL8zbGe4eUI0EZ"
 slug: dataviz
 title: "Dataviz"
 url: "https://www.youtube.com/playlist?list=PL7GdrgVAWcDgq8B_A-hJL8zbGe4eUI0EZ"
-video_count: 78
+video_count: 79
 ---
 
 
 
-## Videos (78)
+## Videos (79)
 
   - YnAAvigoC3A
   - wvTe1ca9bbI
@@ -88,3 +88,4 @@ video_count: 78
   - 4YQoeajyMHA
   - SojNndY8vrk
   - 5iPqMv49R1c
+  - -IE4Tg2EMvw

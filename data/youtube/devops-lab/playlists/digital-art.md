@@ -3,12 +3,12 @@ id: "PL7GdrgVAWcDj8vG4YqrgoKpR9rXlcQabV"
 slug: digital-art
 title: "Digital Art"
 url: "https://www.youtube.com/playlist?list=PL7GdrgVAWcDj8vG4YqrgoKpR9rXlcQabV"
-video_count: 26
+video_count: 27
 ---
 
 
 
-## Videos (26)
+## Videos (27)
 
   - WHzd_9v2ocw
   - J1fyzLzKx4M
@@ -36,3 +36,4 @@ video_count: 26
   - Acp_TcGW-9g
   - cE0LLl7iglY
   - qcgJ1mjcs7c
+  - -IE4Tg2EMvw
