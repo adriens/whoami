@@ -7,7 +7,7 @@ tags: []
 timestamp: '2026-12-09'
 ---
 
-264 concepts ESCO rattachés au profil (retrieved 2026-12-05).
+265 concepts ESCO rattachés au profil (retrieved 2026-12-05).
 
 ## Métiers
 
@@ -112,6 +112,7 @@ timestamp: '2026-12-09'
 - [effectuer une analyse de données](effectuer-une-analyse-de-donnees.md) — 2 entrées
 - [effectuer une analyse de données de sécurité](effectuer-une-analyse-de-donnees-de-securite.md) — 1 entrées
 - [employer des méthodes scientifiques](employer-des-methodes-scientifiques.md) — 1 entrées
+- [encourager des élèves à reconnaître leurs mérites](encourager-des-eleves-a-reconnaitre-leurs-merites.md) — 1 entrées
 - [encourager des équipes à rechercher l’amélioration continue](encourager-des-equipes-a-rechercher-lamelioration-continue.md) — 1 entrées
 - [encourager le renforcement d’équipe](encourager-le-renforcement-dequipe.md) — 1 entrées
 - [endosser vis-à-vis de collègues un rôle de meneur, cherchant avant tout à atteindre les objectifs](endosser-vis-a-vis-de-collegues-un-role-de-meneur-cherchant-avant-tout-a-atteindre-les-objectifs.md) — 1 entrées

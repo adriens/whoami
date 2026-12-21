@@ -11,7 +11,7 @@ timestamp: '2026-12-09'
 
 **Niveau : Expert**
 
-Mots-clés : Enseignement universitaire (Master MIAGE), Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos), Mindful Learning (Ellen Langer), Learning by doing, Mentorat de stagiaires, Tuteur industriel (projets tutorés UNC), Pédagogie par projets réels open source / open data, Knowledge sharing, Vulgarisation technique, Why-first (Sinek), Construction du raisonnement plutôt que dictée de la solution, Conception de stages sur mesure (datascience → APIs → mobile, art génératif, IoT), Mentorat à distance full-remote (GitHub issues comme seul canal), Facilitation UX (Visonneau), Apprenance & intelligence collective — l'apprentissage et le groupe au centre (Lean & Learn, J. Chaize), Supports pédagogiques vidéo (tutoriels HackAVP, séries MIAGE), Scénarios interactifs Killercoda, Suivi et évaluation des apprenants, Recommandation active vers l'emploi (19 recos données)
+Mots-clés : Enseignement universitaire (Master MIAGE), Pédagogie Montessori — inspiration affinée au fil des sessions, autonomie guidée (3 recos), Mindful Learning (Ellen Langer), Learning by doing, Mentorat de stagiaires, Tuteur industriel (projets tutorés UNC), Pédagogie par projets réels open source / open data, Knowledge sharing, Vulgarisation technique, Why-first (Sinek), Construction du raisonnement plutôt que dictée de la solution, Conception de stages sur mesure (datascience → APIs → mobile, art génératif, IoT), Mentorat à distance full-remote (GitHub issues comme seul canal), Facilitation UX (Visonneau), Apprenance & intelligence collective — l'apprentissage et le groupe au centre (Lean & Learn, J. Chaize), Supports pédagogiques vidéo (tutoriels HackAVP, séries MIAGE), Scénarios interactifs Killercoda, Suivi et évaluation des apprenants, Recommandation active vers l'emploi (19 recos données), Mise en valeur des étudiants — tribune publique ouverte (pitch #HackAVP à Tech&Co)
 
 **Compétences ESCO :**
 - [enseigner à l'université](../esco/enseigner-a-l-universite.md) — *skill/competence*
@@ -41,5 +41,6 @@ Mots-clés : Enseignement universitaire (Master MIAGE), Pédagogie Montessori �
 - [évaluer des étudiants](../esco/evaluer-des-etudiants.md) — *skill/competence*
 - [faciliter l’accès au marché du travail](../esco/faciliter-lacces-au-marche-du-travail.md) — *skill/competence*
 - [aider à une recherche d’emploi](../esco/aider-a-une-recherche-demploi.md) — *skill/competence*
+- [encourager des élèves à reconnaître leurs mérites](../esco/encourager-des-eleves-a-reconnaitre-leurs-merites.md) — *skill/competence*
 
 **Tags :** [knowledge-sharing](../tags/knowledge-sharing.md)
