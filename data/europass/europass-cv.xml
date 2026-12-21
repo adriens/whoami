@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Candidate xmlns="http://www.europass.eu/1.0" xmlns:eures="http://www.europass_eures.eu/1.0" xmlns:hr="http://www.hr-xml.org/3" xmlns:oa="http://www.openapplications.org/oagis/9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.europass.eu/1.0 Candidate.xsd">
-  <hr:DocumentID schemeID="whoami-v1.50.6" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
+  <hr:DocumentID schemeID="whoami-v1.50.7" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
   <CandidateSupplier>
-    <hr:PartyID schemeID="whoami-v1.50.6" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
+    <hr:PartyID schemeID="whoami-v1.50.7" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
     <hr:PartyName>Owner</hr:PartyName>
     <PersonContact>
       <PersonName>
@@ -1318,7 +1318,7 @@
       <Title>Compétences transversales</Title>
       <Other>
         <Title>Créativité &amp; Apprentissage autodidacte (Expert)</Title>
-        <Description>&lt;p&gt;Imagination, Connexion de domaines éloignés, Pensée transdisciplinaire, Pensée systémique (feedback loops, complexité), Expérimentation, MIT Media Lab mindset, Rendre l&amp;#x27;invisible visible, Détection d&amp;#x27;inefficacités, Idéation en mouvement, Apprendre → construire → démontrer → enseigner, Curiosité naturelle, Observation du réel, Flow &amp;amp; performance cognitive (S. Kotler)&lt;/p&gt;</Description>
+        <Description>&lt;p&gt;Imagination, Connexion de domaines éloignés, Pensée transdisciplinaire, Pensée systémique (feedback loops, complexité), Expérimentation, MIT Media Lab mindset, Rendre l&amp;#x27;invisible visible, Détection d&amp;#x27;inefficacités, Idéation en mouvement, Apprendre → construire → démontrer → enseigner, Curiosité naturelle, Observation du réel, Flow &amp;amp; performance cognitive (S. Kotler), Data art — visualisation cinématique 3D de données ouvertes (Three.js, edb-noumea)&lt;/p&gt;</Description>
       </Other>
     </Others>
     <Others>
