@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <Candidate xmlns="http://www.europass.eu/1.0" xmlns:eures="http://www.europass_eures.eu/1.0" xmlns:hr="http://www.hr-xml.org/3" xmlns:oa="http://www.openapplications.org/oagis/9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.europass.eu/1.0 Candidate.xsd">
-  <hr:DocumentID schemeID="whoami-v1.50.5" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
+  <hr:DocumentID schemeID="whoami-v1.50.6" schemeName="DocumentIdentifier" schemeAgencyName="EUROPASS" schemeVersionID="4.0" />
   <CandidateSupplier>
-    <hr:PartyID schemeID="whoami-v1.50.5" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
+    <hr:PartyID schemeID="whoami-v1.50.6" schemeName="PartyID" schemeAgencyName="EUROPASS" schemeVersionID="1.0" />
     <hr:PartyName>Owner</hr:PartyName>
     <PersonContact>
       <PersonName>
@@ -1411,7 +1411,7 @@
             <hr:FormattedDateTime>2024-01</hr:FormattedDateTime>
           </StartDate>
         </Date>
-        <Description>&lt;p&gt;Publication de réutilisations sur le portail open data officiel de Nouvelle-Calédonie : analyse et visualisation de données publiques locales à fort impact sociétal (sécurité maritime, qualité des eaux de baignade, sécurité routière). Démarche #techforgood et innovation frugale.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Attaques de requins NC : dataset Kaggle, 3 notebooks d&amp;#x27;analyse géospatiale, rapport PDF généré via Quarto — sécurité maritime citoyenne documentée en data science&lt;/li&gt;&lt;li&gt;Eaux de baignade Nouméa : package Python edb-noumea (PyPI v0.4.0), TUI Go, données live — réutilisation publiée et maintenue sur data.gouv.nc&lt;/li&gt;&lt;li&gt;Pattern reproductible #techforgood : open data → scraping → dataset Kaggle → notebooks → rapport Quarto&lt;/li&gt;&lt;/ul&gt;</Description>
+        <Description>&lt;p&gt;Publication de réutilisations sur le portail open data officiel de Nouvelle-Calédonie : analyse et visualisation de données publiques locales à fort impact sociétal (sécurité maritime, qualité des eaux de baignade, sécurité routière). Démarche #techforgood et innovation frugale.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Attaques de requins NC : dataset Kaggle, 3 notebooks d&amp;#x27;analyse géospatiale, rapport PDF généré via Quarto — sécurité maritime citoyenne documentée en data science&lt;/li&gt;&lt;li&gt;Eaux de baignade Nouméa : package Python edb-noumea (PyPI v0.4.0), TUI Go, données live — réutilisation publiée sur data.gouv.nc, maintenue jusqu&amp;#x27;à la refonte du site source (décembre 2026), clôturée par une visualisation 3D Three.js&lt;/li&gt;&lt;li&gt;Pattern reproductible #techforgood : open data → scraping → dataset Kaggle → notebooks → rapport Quarto&lt;/li&gt;&lt;/ul&gt;</Description>
         <Link>https://data.gouv.nc</Link>
       </Other>
     </Others>
@@ -1813,8 +1813,11 @@
           <StartDate>
             <hr:FormattedDateTime>2025-09</hr:FormattedDateTime>
           </StartDate>
+          <EndDate>
+            <hr:FormattedDateTime>2026-12</hr:FormattedDateTime>
+          </EndDate>
         </Date>
-        <Description>&lt;p&gt;Package PyPI (stack uv) scraper de la qualité des eaux de baignade à Nouméa. Écosystème complet : TUI Go/BubbleTea, dataset Kaggle, live CSV data, graphiques automatiques. v0.4.0 mai 2026.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Activement maintenu — v0.4.0 mai 2026&lt;/li&gt;&lt;li&gt;HuggingFace MCP Space : rastadidi/edb-noumea — serveur MCP pour accès direct aux données de qualité des eaux depuis les agents IA&lt;/li&gt;&lt;li&gt;Écosystème complet : PyPI + Kaggle + GitHub Actions + TUI Go&lt;/li&gt;&lt;li&gt;Exemple de data citizen appliqué au quotidien&lt;/li&gt;&lt;li&gt;Genèse documentée dans une série LinkedIn Pulse 2019 : API REST → SVG badges → Twitter bot → AR → smart city (5 articles)&lt;/li&gt;&lt;/ul&gt;</Description>
+        <Description>&lt;p&gt;Package PyPI (stack uv) scraper de la qualité des eaux de baignade à Nouméa. Écosystème complet : TUI Go/BubbleTea, dataset Kaggle, live CSV data, graphiques automatiques, serveur MCP, expérience 3D Three.js. v0.4.0 mai 2026. Clôturé en décembre 2026 : la refonte du site de la Ville de Nouméa ne permet plus de lire les données et ne présente plus les relevés de pollution — fin de la saga célébrée par une œuvre data-driven cinématique.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Maintenu de septembre 2025 à décembre 2026 (v0.4.0 mai 2026) — historique quotidien des relevés (E. coli, entérocoques) préservé en CSV versionné, mis à jour par GitHub Actions : https://github.com/adriens/edb-noumea-data&lt;/li&gt;&lt;li&gt;Finale (décembre 2026) : visualisation cinématique 3D en Three.js de près d&amp;#x27;un an de relevés — vol « 4 dimensions » au-dessus des plages de Nouméa (espace + temps), anneaux de qualité par zone, barres par point de prélèvement, timeline des ouvertures/fermetures de baignade ; interactive (souris, tactile, manette), pensée pour un écran de surf shop. Code : https://github.com/adriens/edb-noumea-threejs — démo : https://adriens.github.io/edb-noumea-threejs/ — article : https://dev.to/adriens/i-created-an-cinematic-data-driven-artwork-from-ocean-pollution-w-threejs-3882 — vidéo : https://youtu.be/-IE4Tg2EMvw&lt;/li&gt;&lt;li&gt;Pistes ML révélées par la visualisation : corrélations de pollution entre plages, et prévision de la qualité de l&amp;#x27;eau par site à partir de l&amp;#x27;historique des pluies (données à demander à data.gouv.nc)&lt;/li&gt;&lt;li&gt;HuggingFace MCP Space : rastadidi/edb-noumea — serveur MCP pour accès direct aux données de qualité des eaux depuis les agents IA&lt;/li&gt;&lt;li&gt;Écosystème complet : PyPI + Kaggle + GitHub Actions + TUI Go&lt;/li&gt;&lt;li&gt;Exemple de data citizen appliqué au quotidien&lt;/li&gt;&lt;li&gt;Genèse documentée dans une série LinkedIn Pulse 2019 : API REST → SVG badges → Twitter bot → AR → smart city (5 articles)&lt;/li&gt;&lt;li&gt;Saga documentée : playlist YouTube dédiée (9 vidéos), articles Dev.to, composants multiples (SDK PyPI, TUI Go, repo de données, MCP Space, Three.js)&lt;/li&gt;&lt;/ul&gt;</Description>
         <Link>https://pypi.org/project/edb-noumea/</Link>
       </Other>
     </Others>
