@@ -3138,7 +3138,8 @@
         "Supports pédagogiques vidéo (tutoriels HackAVP, séries MIAGE)",
         "Scénarios interactifs Killercoda",
         "Suivi et évaluation des apprenants",
-        "Recommandation active vers l'emploi (19 recos données)"
+        "Recommandation active vers l'emploi (19 recos données)",
+        "Mise en valeur des étudiants — tribune publique ouverte (pitch #HackAVP à Tech&Co)"
       ],
       "x-esco": [
         {
@@ -3375,6 +3376,14 @@
           "type": "skill/competence",
           "covers": [
             "Recommandation active vers l'emploi (19 recos données)"
+          ]
+        },
+        {
+          "uri": "http://data.europa.eu/esco/skill/f5dc20ae-8b2f-4c9b-b4fa-e9e8c81dbcf4",
+          "label": "encourager des élèves à reconnaître leurs mérites",
+          "type": "skill/competence",
+          "covers": [
+            "Mise en valeur des étudiants — tribune publique ouverte (pitch #HackAVP à Tech&Co)"
           ]
         }
       ],
@@ -6463,7 +6472,7 @@
   ],
   "meta": {
     "canonical": "https://raw.githubusercontent.com/adriens/whoami/main/manual/resume.json",
-    "version": "v1.50.4",
+    "version": "v1.50.5",
     "lastModified": "2026-12-09",
     "theme": "elegant",
     "x-esco-retrieved": "2026-12-05"
