@@ -4,9 +4,9 @@ url: https://github.com/adriens/schemacrawler-deb
 description: "Debian package for schemacrawler"
 language: Shell
 topics: [schemacrawler, debian, deb, package, installer]
-stars: 10
+stars: 11
 created_at: 2014-08-20
-updated_at: 2026-08-02
+updated_at: 2026-12-31
 archived: false
 has_readme: true
 ---
